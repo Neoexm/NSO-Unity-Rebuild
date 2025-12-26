@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: 01_Psychedelic Volume
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 2546b00e7f043804aae480b39bd3fe6a, type: 2}
+  - {fileID: 11400000, guid: 5dee11555230a8d44bfac1adc7fc7cc3, type: 2}
+  - {fileID: 11400000, guid: 906e5f115904aa1409419decc703aff7, type: 2}
+  - {fileID: 11400000, guid: 094029a94930d1c46801caec3aef7ef7, type: 2}
+  - {fileID: 11400000, guid: 1df58aa50a25aac429b5da0dc66ca25c, type: 2}
+  - {fileID: 11400000, guid: 8841de6dab5cbd44c8029e41171fc6af, type: 2}
+  - {fileID: 11400000, guid: 52be972fac39b494b87f7ee1fde7117c, type: 2}
+  - {fileID: 11400000, guid: 464e8a7880a0c824b81923dda8b9111a, type: 2}
+  - {fileID: 11400000, guid: 888ad7dddca141b4eaa3e1a87f88c22e, type: 2}
+  - {fileID: 11400000, guid: e45b0d95e23750c40a5a88f7e4ac2dfa, type: 2}
+  - {fileID: 11400000, guid: ca5753d0f602f8e4c901f612dc6d80d8, type: 2}
+  - {fileID: 11400000, guid: db19e9bba6a1519429940497142fc1dc, type: 2}

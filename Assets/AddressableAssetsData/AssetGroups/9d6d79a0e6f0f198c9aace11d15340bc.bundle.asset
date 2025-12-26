@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 9d6d79a0e6f0f198c9aace11d15340bc.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 9d6d79a0e6f0f198c9aace11d15340bc.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 44c82a1a60b7ea545b69f40b9e9d0200
+  m_SerializeEntries:
+  - m_GUID: de1284fa89e64a78a552ec49cf60cc99
+    m_Address: Assets/Images/stream_ame_idle_normal_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37fb38552fba4bbc9974915e9230ed28
+    m_Address: Assets/Images/stream_ame_negative_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: baaf55da6e72409ebd9b7ea7d4557a51
+    m_Address: Assets/Images/stream_ame_negative_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ade74b84e26f43199c96da01134987af
+    m_Address: Assets/Images/stream_ame_negative_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4880ff60af184fa9a9dbaba7f3edb063
+    m_Address: Assets/Images/stream_ame_negative_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5de66bd0888642d6a42a04f21b0ba30d
+    m_Address: Assets/Images/stream_ame_negative_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0920ddd11f6e41c79e5982bca09337b0
+    m_Address: Assets/Images/stream_ame_negative_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b348b737b0c46829e087dabee4a8018
+    m_Address: Assets/Images/stream_ame_negative_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f0d9bd562c34f8abbb2a5dba58ad577
+    m_Address: Assets/Images/stream_ame_negative_007.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c47626ae67404369baa155d593904f2f
+    m_Address: Assets/Images/stream_ame_negative_008.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3cbe0ffdd7e44e9a3bb5dc2a88cde3d
+    m_Address: Assets/Images/stream_ame_negative_009.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 64e2ba85e99c4547b23b857a45d1b0e9
+    m_Address: Assets/Images/stream_ame_negative_010.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0e149f34ad346159fdc3d531bb0762a
+    m_Address: Assets/Images/stream_ame_negative_011.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b53d2cea906b4413a9fb2c45644929f2
+    m_Address: Assets/Images/stream_ame_negative_012.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25156b576dd149b282a8a8551c981548
+    m_Address: Assets/Images/stream_ame_negative_013.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5b1b716e2b641679d9226d7581a577c
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Ame/C/stream_ame_negative/stream_ame_negative_c.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 23652d3e175e9af48a8b631b6eac332b, type: 2}
+    - {fileID: 11400000, guid: 7f6fce64552a374499c3532005dd5b7d, type: 2}

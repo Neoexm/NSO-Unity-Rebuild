@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: 04_Colorful Noise
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 105b5d6d807c15e4a86f585b6dd0a966, type: 2}
+  - {fileID: 11400000, guid: 4b7616fbf6d9535458b24e68992922ad, type: 2}
+  - {fileID: 11400000, guid: 49d88ccb7c0ed3f4c87193d3d537dec6, type: 2}
+  - {fileID: 11400000, guid: 4241039c727c6164d9b3bab6aea1fb84, type: 2}
+  - {fileID: 11400000, guid: b7fd3189ec9618b419179e8c1443a864, type: 2}
+  - {fileID: 11400000, guid: b5475fb43336f9940b58ed4d61a8879d, type: 2}
+  - {fileID: 11400000, guid: d07a226c9b3f1be46adb13b6ce542ec5, type: 2}
+  - {fileID: 11400000, guid: 2a58435625020c04398596fca1e7b82e, type: 2}
+  - {fileID: 11400000, guid: b2394954eeb2c2847a0ca0b8796e8110, type: 2}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 0e345a4ae8ffcda6c7de72ec6466b468.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 0e345a4ae8ffcda6c7de72ec6466b468.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 582d93044292f084aa958c498ad2c65e
+  m_SerializeEntries:
+  - m_GUID: 1b9ae7b281814ecfa3766a9e8d4f82ea
+    m_Address: Assets/Resources/_NGO/FunArts/Pi/@zoz3_g.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: b5e94fa3245ed3d43a85a12e5ac066cc, type: 2}
+    - {fileID: 11400000, guid: 26a0bcaf13932cb49a297f177c8f0552, type: 2}

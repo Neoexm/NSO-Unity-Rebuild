@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 9068cd79bad96c4af349d004a6cb3067.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 9068cd79bad96c4af349d004a6cb3067.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 084f2c71525d7ec488f947be6925b6f2
+  m_SerializeEntries:
+  - m_GUID: c5a094ee099442e697fedf82773be5d9
+    m_Address: Assets/Images/stream_ame_idle_happy_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fd905fcde264cffbaebd096d587f9c8
+    m_Address: Assets/Images/stream_ame_idle_happy_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fc55c4525a94f6f821ee9a5de3ba326
+    m_Address: Assets/Images/stream_ame_idle_happy_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c594772d3364420b5afd2d8a1d6e9bc
+    m_Address: Assets/Images/stream_ame_idle_happy_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a0fcab5a0714eebb1910da083f94177
+    m_Address: Assets/Images/stream_ame_idle_happy_007.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f1720c7b20724850a82728f93c62f025
+    m_Address: Assets/Images/stream_ame_idle_happy_008.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c14a32d35de4e3f8287171426975519
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Ame/F/stream_ame_idle_happy/stream_ame_idle_happy_f.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 915cd851e1298974da662fcc41e86b5b, type: 2}
+    - {fileID: 11400000, guid: 4d646f54d7012d64ba907efe78b3b78b, type: 2}

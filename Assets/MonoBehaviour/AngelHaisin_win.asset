@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: AngelHaisin_win
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 85550503d3820154b854ffa0e9c9ee11, type: 2}
+  - {fileID: 11400000, guid: 62921f8ba126e5142ae6c2825838a4d9, type: 2}
+  - {fileID: 11400000, guid: ea90faffba16e394d9046b7aff282471, type: 2}
+  - {fileID: 11400000, guid: 02fde4ca9569c3b42a66855a637de46e, type: 2}
+  - {fileID: 11400000, guid: 1c3f529c09546bd4e9ed7e620692be7d, type: 2}
+  - {fileID: 11400000, guid: e13b631bdd92cb642bc3c05b1049dc03, type: 2}
+  - {fileID: 11400000, guid: 30cdc35062af7394dae0cc7c1976e665, type: 2}
+  - {fileID: 11400000, guid: 41ae31f95ed4c794293d45b55c760dfa, type: 2}
+  - {fileID: 11400000, guid: 3f60a68c8fef6f0458d4edfa4dd108fe, type: 2}
+  - {fileID: 11400000, guid: 0534459bfa4db8c4880cc9cc0e8ac0e3, type: 2}
+  - {fileID: 11400000, guid: e8a11a89e7c370e48a2bf8baacc39e79, type: 2}
+  - {fileID: 11400000, guid: c1b81ea409f467d42950df76ba6061d3, type: 2}

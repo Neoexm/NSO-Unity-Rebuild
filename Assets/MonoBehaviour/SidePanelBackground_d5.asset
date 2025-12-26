@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2066717626, guid: d7d39c7af4b6164eacffbba6984d9483, type: 3}
+  m_Name: "SidePanelBackground"
+  m_EditorClassIdentifier: 
+  active: 0
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0.197
+  color1:
+    m_OverrideState: 1
+    m_Value: {r: 0.9245283, g: 0.2921858, b: 0.5388044, a: 1}
+  color2:
+    m_OverrideState: 1
+    m_Value: {r: 0.735849, g: 0.07289071, b: 0.267198, a: 1}

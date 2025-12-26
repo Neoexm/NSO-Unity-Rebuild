@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 2b5bc14da5ae5d542944ac4be0216ad6.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 2b5bc14da5ae5d542944ac4be0216ad6.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: a441debe4a836eb41935f0a5877eb3fb
+  m_SerializeEntries:
+  - m_GUID: 8f44227611d64cf995169c456307c141
+    m_Address: Assets/Images/stream_cho_anken_business7_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a26814bfe42543b5a0e68540b25586c7
+    m_Address: Assets/Images/stream_cho_anken_business7_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 06b99ef6db46493f8b4ee29fdc545220
+    m_Address: Assets/Images/stream_cho_anken_business7_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d668890ed6294276801fcaa402ec6df0
+    m_Address: Assets/Images/stream_cho_anken_business7_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2decc3c869e54ae4a52ec203d78519a1
+    m_Address: Assets/Images/stream_cho_anken_business7_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5735de052f64714a5a1c9c476e1db1d
+    m_Address: Assets/Images/stream_cho_anken_business7_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: adf6454492354d7bb63b4b5ae106fae6
+    m_Address: Assets/Images/stream_cho_anken_business7_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 923d77cc983342aa9bf190c6beb06437
+    m_Address: Assets/Images/stream_cho_anken_business7_007.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d4e4a02fce754611ac92f2cf016cdb8c
+    m_Address: Assets/Images/stream_cho_anken_business7_008.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66865e7eb45d414d9fda9dc988945db7
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Cho/stream_cho_anken_business7/stream_cho_anken_business7.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 47a0170855cb8224081e99fe5d798374, type: 2}
+    - {fileID: 11400000, guid: 68c4d49595778e247ad89d59a9fc618c, type: 2}

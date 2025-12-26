@@ -1,0 +1,732 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82ec12618fd8aae0e2b3a094161f789f, type: 3}
+  m_Name: AnimationKeyVODataStore
+  m_EditorClassIdentifier:
+  loadingType: 1
+  loadingServerUrl:
+  csv: {fileID: 4900000, guid: 40609636c3ea24149bfe86d4f98c531c, type: 3}
+  items:
+  - id: 'AnimatorController:'
+    key: none
+    animationCategory: 0
+  - id: AnimatorStateMachine:Base
+    key: none
+    animationCategory: 0
+  - id: AnimatorStateMachine:New---
+    key: none
+    animationCategory: 0
+  - id: Base
+    key: none
+    animationCategory: 0
+  - id: Chotenchan
+    key: none
+    animationCategory: 0
+  - id: Empty
+    key: none
+    animationCategory: 0
+  - id: 'MonoBehaviour:'
+    key: none
+    animationCategory: 0
+  - id: stream_ame_yanda_carisma
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_akaruku
+    key: none
+    animationCategory: 0
+  - id: stream_cho_akaruku_fever
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_akaruku_superchat
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_akaruku_win_stop
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_angel
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_anken_business1
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_anken_business10
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_anken_business2
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_anken_business3
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_business4
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_business5
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_business6
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_business7
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_business8
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_anken_business9
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_anken_figure1
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_anken_figure2
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_figure3
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_figure4
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_figure5
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_figure6
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_figure7
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_anken_game1
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_game2
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_game3
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_game4
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_game5
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_game6
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_game7
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_game8
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_game9
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_juice1
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_juice2
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_juice3
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_juice4
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_juice5
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_juice6
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_juice7
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_juice8
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_make1
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_make2
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_make3
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_make4
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_make5
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_make6
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_make7
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_make8
+    key: action
+    animationCategory: 6
+  - id: stream_cho_anken_make9
+    key: action
+    animationCategory: 6
+  - id: stream_cho_asmr1
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_asmr2
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_asmr3
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_asmr4
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_asmr5
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_asmr6
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_asmr7
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_asmr7_end
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_asmr8
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_bad
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_balanceball
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_balanceball_asmr
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_balanceball_start
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_chance_blackout
+    key: special
+    animationCategory: 5
+  - id: stream_cho_chance_blackout_back
+    key: special
+    animationCategory: 5
+  - id: stream_cho_chance_porori_idle
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_chance_porori_win
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_chance_porori_win_stop
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_chance_porori_win2
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_chance_porori_win3
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_craziness1
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_craziness2
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_craziness3
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_craziness4
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_crying
+    key: none
+    animationCategory: 0
+  - id: stream_cho_crying_angry
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_dokuzetsu
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_dokuzetsu_fever
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_dokuzetsu_superchat
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_dokuzetsu_win_stop
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_eeto
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_end
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_fan1
+    key: special
+    animationCategory: 5
+  - id: stream_cho_fan2
+    key: special
+    animationCategory: 5
+  - id: stream_cho_fan3
+    key: special
+    animationCategory: 5
+  - id: stream_cho_fan4
+    key: special
+    animationCategory: 5
+  - id: stream_cho_fan5
+    key: special
+    animationCategory: 5
+  - id: stream_cho_fan6
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_ape
+    key: none
+    animationCategory: 0
+  - id: stream_cho_game_ape1
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_ape2
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_ape3
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_ape4
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_ape5
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_fever
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_sayo1
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_sayo2
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_sayo3
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_sayo4
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_sayo5
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_superchat
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_twilight1
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_twilight2
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_twilight3
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_twilight4
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_twilight5
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_twilight6
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_twilight7
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_twilight8
+    key: special
+    animationCategory: 5
+  - id: stream_cho_game_win_stop
+    key: special
+    animationCategory: 5
+  - id: stream_cho_gaoo
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_grandend1
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_grandend2
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_grandend3
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_grgr
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_grgr2
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_grgr3
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_grgr4
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_h
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_h_fever
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_h_superchat
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_h_win_stop
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_hera
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_hera_fever
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_hera_superchat
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_hera_win_stop
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_hera2
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_hera3
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_hitotabi1
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_hitotabi2
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_horror_anger
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_bokoboko
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_comment
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_eeto
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_glare
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_idle
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_iei
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_kashikoma
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_laugh
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_lower
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_horror_omae
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_smile
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_horror_teach
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_ice
+    key: none
+    animationCategory: 0
+  - id: stream_cho_ice1
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_ice2
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_kakkoyoku
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_kakkoyoku_fever
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_kakkoyoku_superchat
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_kakkoyoku_win_stop
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_kashikoma
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_kashikoma_otaku
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_kawaiku
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_kawaiku_fever
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_kawaiku_superchat
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_kawaiku_win_stop
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_kobiru
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_kobiru_fever
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_kobiru_microphone
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_kobiru_superchat
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_kobiru_superchat_microphone
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_kobiru_win_stop
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_kyouso1
+    key: special
+    animationCategory: 5
+  - id: stream_cho_kyouso2
+    key: special
+    animationCategory: 5
+  - id: stream_cho_kyouso3
+    key: special
+    animationCategory: 5
+  - id: stream_cho_kyouso4
+    key: special
+    animationCategory: 5
+  - id: stream_cho_kyouso5
+    key: special
+    animationCategory: 5
+  - id: stream_cho_meta
+    key: special
+    animationCategory: 5
+  - id: stream_cho_ntr
+    key: special
+    animationCategory: 5
+  - id: stream_cho_ntr1
+    key: special
+    animationCategory: 5
+  - id: stream_cho_ntr2
+    key: special
+    animationCategory: 5
+  - id: stream_cho_ntr3
+    key: special
+    animationCategory: 5
+  - id: stream_cho_ntr4
+    key: special
+    animationCategory: 5
+  - id: stream_cho_ntr5
+    key: special
+    animationCategory: 5
+  - id: stream_cho_nyo
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_otaku
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_otaku_fever
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_otaku_superchat
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_otaku_win_stop
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_otaku2
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_peace
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_pointing
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_pointing_microphone
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_pointing_otaku
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_pointing_porori
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_pointing2
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_porori_pokan
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_pout
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_pray
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_reaction_ape
+    key: special
+    animationCategory: 5
+  - id: stream_cho_reaction_asmr1
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_reaction_asmr2
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_reaction_game
+    key: special
+    animationCategory: 5
+  - id: stream_cho_reaction_grgr
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_reaction_juice
+    key: action
+    animationCategory: 6
+  - id: stream_cho_reaction_make
+    key: action
+    animationCategory: 6
+  - id: stream_cho_reaction_porori
+    key: sensitive
+    animationCategory: 2
+  - id: stream_cho_reaction_twilight
+    key: special
+    animationCategory: 5
+  - id: stream_cho_reaction_yukkuri1
+    key: special
+    animationCategory: 5
+  - id: stream_cho_reaction1
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_reaction2
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_richter
+    key: none
+    animationCategory: 0
+  - id: stream_cho_sayonara
+    key: special
+    animationCategory: 5
+  - id: stream_cho_sayonara1
+    key: special
+    animationCategory: 5
+  - id: stream_cho_sayonara2
+    key: special
+    animationCategory: 5
+  - id: stream_cho_sayonara3
+    key: special
+    animationCategory: 5
+  - id: stream_cho_sayonaraend
+    key: special
+    animationCategory: 5
+  - id: stream_cho_shobon
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_shobon_smile
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_sleepy1
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_sleepy2
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_sleepy3
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_sorrow_smile
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_su
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_su_fever
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_su_smile
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_su_superchat
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_su_win_stop
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_teach
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_teach2
+    key: normal
+    animationCategory: 1
+  - id: stream_cho_unrest
+    key: emotion
+    animationCategory: 3
+  - id: stream_cho_vomiting1
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_vomiting2
+    key: yami
+    animationCategory: 4
+  - id: stream_cho_yukkuri_anger
+    key: special
+    animationCategory: 5
+  - id: stream_cho_yukkuri_bye
+    key: special
+    animationCategory: 5
+  - id: stream_cho_yukkuri_cry
+    key: special
+    animationCategory: 5
+  - id: stream_cho_yukkuri_idle
+    key: special
+    animationCategory: 5
+  - id: stream_cho_yukkuri_smile
+    key: special
+    animationCategory: 5
+  - id: stream_cho_yukkuri_teach
+    key: special
+    animationCategory: 5
+  - id: stream_cho_yukkuri_wink
+    key: special
+    animationCategory: 5
+  - id: stream_cho_crying_angry
+    key: emotion
+    animationCategory: 3

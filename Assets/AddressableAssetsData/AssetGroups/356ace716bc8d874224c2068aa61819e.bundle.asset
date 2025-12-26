@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 356ace716bc8d874224c2068aa61819e.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 356ace716bc8d874224c2068aa61819e.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 10f9932c64894d64ea651c30bde4ca01
+  m_SerializeEntries:
+  - m_GUID: 9cce18b8a6ca43a89e539a9803101138
+    m_Address: Assets/Resources/_NGO/FunArts/Pi/@shida_eqe.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 39decd1800d99f54fbc51d72e8b8aeaa, type: 2}
+    - {fileID: 11400000, guid: 1dd535a3e59518040a37b67e029be7f3, type: 2}

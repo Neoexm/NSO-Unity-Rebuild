@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0846b37e1747c301bbd54b0fbc23ad1, type: 3}
+  m_Name: PlatformDiffAnimationMaster
+  m_EditorClassIdentifier:
+  platformDiffAnimationEntities:
+  - platformDiffAnimationKey: 1
+    steamAnimationName: stream_ame_drag_b
+    ceroDAnimationName: stream_ame_okashi_macaron
+  - platformDiffAnimationKey: 2
+    steamAnimationName: stream_ame_drag_d
+    ceroDAnimationName: stream_ame_okashi_cigarette
+  - platformDiffAnimationKey: 3
+    steamAnimationName: stream_ame_drag_c
+    ceroDAnimationName: stream_ame_okashi_cake
+  - platformDiffAnimationKey: 4
+    steamAnimationName: stream_ame_drag_g
+    ceroDAnimationName: stream_ame_okashi_candy
+  - platformDiffAnimationKey: 5
+    steamAnimationName: stream_ame_drag_a
+    ceroDAnimationName: stream_ame_okashi_cooky

@@ -1,0 +1,207 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dfe76e52f88ad4087170d0291832ca47, type: 3}
+  m_Name: "StampTypeToData"
+  m_EditorClassIdentifier: 
+  stampTypeToData:
+  - type: 0
+    JpImage: {fileID: 21300000, guid: 821324e7ca8647cb969aae972db52551, type: 3}
+    EnImage: {fileID: 21300000, guid: 7ba1d7e9ce6643ae94ab15bac895f2a0, type: 3}
+    CnImage: {fileID: 21300000, guid: 7d79b023a19e4ef68cb90da568341304, type: 3}
+    KoImage: {fileID: 21300000, guid: d2d25df3bee940f592540191f79885b9, type: 3}
+    TwImage: {fileID: 21300000, guid: 47e8f1c3655441609dda925897fbf779, type: 3}
+    VnImage: {fileID: 21300000, guid: 3093bdcaec07467daa0eb6cfd18f5004, type: 3}
+    FrImage: {fileID: 21300000, guid: 76b1dc08a525418b9c577ede080aa5ec, type: 3}
+    ItImage: {fileID: 21300000, guid: bdbe552f18154d65ad40195870d3b15d, type: 3}
+    GeImage: {fileID: 21300000, guid: 1af179a4744449bfa562a125dc786ce1, type: 3}
+    SpImage: {fileID: 21300000, guid: 737765e1060a4f95a8550302bfce0cd2, type: 3}
+    RuImage: {fileID: 21300000, guid: ddbb5e8cd6c5456ab9b552c3bbfa9826, type: 3}
+  - type: 1
+    JpImage: {fileID: 21300000, guid: 7a0facb6d25a4dc3be2d08e00a6c1636, type: 3}
+    EnImage: {fileID: 21300000, guid: e30b128269b24a8b85839b35454a1785, type: 3}
+    CnImage: {fileID: 21300000, guid: 550447b02a5d45d0a25aa93ac30a1b35, type: 3}
+    KoImage: {fileID: 21300000, guid: b5fa5369746c4a13bb61b51fb1ed9204, type: 3}
+    TwImage: {fileID: 21300000, guid: db15bad7ca8748399b6fa7aa051b1602, type: 3}
+    VnImage: {fileID: 21300000, guid: 322a7053fc324a919a26c42a319ea03a, type: 3}
+    FrImage: {fileID: 21300000, guid: 6633d3529b4e41bf9fe69f50b98b6077, type: 3}
+    ItImage: {fileID: 21300000, guid: 999b3024992841b78f1c892597133a39, type: 3}
+    GeImage: {fileID: 21300000, guid: b432d9a867814813aaad0fea6048684e, type: 3}
+    SpImage: {fileID: 21300000, guid: 2630ec48a0894aed9081d46d97a24725, type: 3}
+    RuImage: {fileID: 21300000, guid: 934ac40760d94c4a8f6c3f4deb266198, type: 3}
+  - type: 2
+    JpImage: {fileID: 21300000, guid: e2680776c5a54808b0c00a8344b5c506, type: 3}
+    EnImage: {fileID: 21300000, guid: 89dd1f1655e14c6daaa2aae22abd16e6, type: 3}
+    CnImage: {fileID: 21300000, guid: 9979947e545e45099b1fb516e7c84708, type: 3}
+    KoImage: {fileID: 21300000, guid: 0b448e507c674e9093206a31f71e7837, type: 3}
+    TwImage: {fileID: 21300000, guid: 1aef442f820a480a8895ef0c24d9fcd3, type: 3}
+    VnImage: {fileID: 21300000, guid: 009ce85071b640abb27f627725bd8d81, type: 3}
+    FrImage: {fileID: 21300000, guid: d51205e67df44a6dacf48f76cd7f3a40, type: 3}
+    ItImage: {fileID: 21300000, guid: 61119048523e4fc191b0692f3535f495, type: 3}
+    GeImage: {fileID: 21300000, guid: ac473710eb5a4d90b0affb685a578e40, type: 3}
+    SpImage: {fileID: 21300000, guid: ed635d3411284b5db332a24e46fbb060, type: 3}
+    RuImage: {fileID: 21300000, guid: e1431b8f97a843bba37bf51d8375f7ee, type: 3}
+  - type: 3
+    JpImage: {fileID: 21300000, guid: 5daf9dd336e444068df79e975625f9f9, type: 3}
+    EnImage: {fileID: 21300000, guid: cb6933a0a60f4c4a845b1941d96e04fd, type: 3}
+    CnImage: {fileID: 21300000, guid: d8b89dcaab4c463eb20ed6966d93796c, type: 3}
+    KoImage: {fileID: 21300000, guid: a9deb74dd4674dd4b78828ce2460752b, type: 3}
+    TwImage: {fileID: 21300000, guid: 8f0b5d83924b4aaba525dcf43844ea99, type: 3}
+    VnImage: {fileID: 21300000, guid: 3108b7f046bf4f1bb90d781f5ccf5200, type: 3}
+    FrImage: {fileID: 21300000, guid: 45eabebf97f14952854eb51cb309a0ff, type: 3}
+    ItImage: {fileID: 21300000, guid: 166ad4fea2d845488a52940fe7bc0c9a, type: 3}
+    GeImage: {fileID: 21300000, guid: f21bcdbce92c4a0890de0a7c610357dd, type: 3}
+    SpImage: {fileID: 21300000, guid: 9c122c23abc341f9ba75f7713a4a8c9e, type: 3}
+    RuImage: {fileID: 21300000, guid: d729015affc246e49b84acd0dee6b9ad, type: 3}
+  - type: 4
+    JpImage: {fileID: 21300000, guid: 744cb9d7bfab46adad1f1773c877b6d9, type: 3}
+    EnImage: {fileID: 21300000, guid: 9dd290dbe6a7467abf4f035bfb160b37, type: 3}
+    CnImage: {fileID: 21300000, guid: 2bfa5453d45149ed9c70717e973f533d, type: 3}
+    KoImage: {fileID: 21300000, guid: a155f71c83d14e94a6815061e8c8b094, type: 3}
+    TwImage: {fileID: 21300000, guid: 0be669145b4d46dd968ecb2f8833482e, type: 3}
+    VnImage: {fileID: 21300000, guid: 443b5e9b478f4bc4b71d3424f70cd0c2, type: 3}
+    FrImage: {fileID: 21300000, guid: 90b3254dd2394f8197147b9847514f41, type: 3}
+    ItImage: {fileID: 21300000, guid: 4aa8f013c9374ebc8abd54de002eb752, type: 3}
+    GeImage: {fileID: 21300000, guid: dfeb4235f0af4a16b27cb91d7b065b65, type: 3}
+    SpImage: {fileID: 21300000, guid: 06f2ce377d9b42f09d520aa4075b3eed, type: 3}
+    RuImage: {fileID: 21300000, guid: 99a1af6c50694900a5340b31373782ca, type: 3}
+  - type: 5
+    JpImage: {fileID: 21300000, guid: 5066bd75b31f4d39aeac5f31e2c0bec4, type: 3}
+    EnImage: {fileID: 21300000, guid: 65177287a7c34fe893e5509c4600ea4c, type: 3}
+    CnImage: {fileID: 21300000, guid: 1d254148a6524a53bd8b3744c367bac4, type: 3}
+    KoImage: {fileID: 21300000, guid: 53e3341198a341ec9333e342dd139387, type: 3}
+    TwImage: {fileID: 21300000, guid: f6b488c9397246abbbc3ce8c8ed439b2, type: 3}
+    VnImage: {fileID: 21300000, guid: 825fb5d97f7b454e99c2c81e5d11a3bc, type: 3}
+    FrImage: {fileID: 21300000, guid: 74046de037f841a2a8d5476d04f709c8, type: 3}
+    ItImage: {fileID: 21300000, guid: ced65737a9d2430dae8a8badc85a86d3, type: 3}
+    GeImage: {fileID: 21300000, guid: 60a23fd6680a45efb0760c8a621ed4d9, type: 3}
+    SpImage: {fileID: 21300000, guid: e84705e4ca9f4e85a5167ed41c3249d4, type: 3}
+    RuImage: {fileID: 21300000, guid: c237ed0f5862401eb10535809a2314e3, type: 3}
+  - type: 6
+    JpImage: {fileID: 21300000, guid: 3d66fcf7f53c45a0a5e8ed237aa4d2ce, type: 3}
+    EnImage: {fileID: 21300000, guid: 1c67cf63684a45539a7f5122941f10b3, type: 3}
+    CnImage: {fileID: 21300000, guid: c2f57ad90cc24ee8af66fce7bf91a69d, type: 3}
+    KoImage: {fileID: 21300000, guid: 3f65827138e74932919ce628a68d10f4, type: 3}
+    TwImage: {fileID: 21300000, guid: e9f4d13c57524fc882df933cbc985130, type: 3}
+    VnImage: {fileID: 21300000, guid: e12419987ab94e148423f4770b127926, type: 3}
+    FrImage: {fileID: 21300000, guid: 633658faa6154504852353741ee483f6, type: 3}
+    ItImage: {fileID: 21300000, guid: 5dfc8d4730bf433e8c134f2277bd70dc, type: 3}
+    GeImage: {fileID: 21300000, guid: 78526d21bea54afaa531c61e98c1f083, type: 3}
+    SpImage: {fileID: 21300000, guid: e5b24c2fe05542ab84693f7ee65d5918, type: 3}
+    RuImage: {fileID: 21300000, guid: 4ffb72fb9afc47f7ae1d12067442e801, type: 3}
+  - type: 7
+    JpImage: {fileID: 21300000, guid: 7259c6cd3598435f970973c63cc6c22a, type: 3}
+    EnImage: {fileID: 21300000, guid: f67a3de2f87c4406b0a86fa8263fb52c, type: 3}
+    CnImage: {fileID: 21300000, guid: 620589e7f8414cb4804706a09ff18bbe, type: 3}
+    KoImage: {fileID: 21300000, guid: 96ae362405e34cfeb5b51a5b1bb405e0, type: 3}
+    TwImage: {fileID: 21300000, guid: 72504f5ad07f4bbf92b78b4a61d49463, type: 3}
+    VnImage: {fileID: 21300000, guid: 781fa8769f5a434da34d4bf9fea1fd29, type: 3}
+    FrImage: {fileID: 21300000, guid: bda09861dd444d63aff6f3fa1d1ec556, type: 3}
+    ItImage: {fileID: 21300000, guid: 02efc74337994382bd2a6dedaef6812b, type: 3}
+    GeImage: {fileID: 21300000, guid: 3cea155103e34845bc9e07a08a0ac0f9, type: 3}
+    SpImage: {fileID: 21300000, guid: fb9f968cc5fb4c82af8cd9747b2919e4, type: 3}
+    RuImage: {fileID: 21300000, guid: df892ecdc4a249d5923429f4bdff8b35, type: 3}
+  - type: 9
+    JpImage: {fileID: 21300000, guid: aa4317b96c834c14a3fddf16834fb327, type: 3}
+    EnImage: {fileID: 21300000, guid: aa4317b96c834c14a3fddf16834fb327, type: 3}
+    CnImage: {fileID: 21300000, guid: aa4317b96c834c14a3fddf16834fb327, type: 3}
+    KoImage: {fileID: 21300000, guid: aa4317b96c834c14a3fddf16834fb327, type: 3}
+    TwImage: {fileID: 21300000, guid: aa4317b96c834c14a3fddf16834fb327, type: 3}
+    VnImage: {fileID: 21300000, guid: 33d711b05cb3450aa362aca1f8971d18, type: 3}
+    FrImage: {fileID: 21300000, guid: fe4a4b2699b1453488fadf4b865223cf, type: 3}
+    ItImage: {fileID: 21300000, guid: 30657117af774992997a425ff65fcc5e, type: 3}
+    GeImage: {fileID: 21300000, guid: 967405ba3fee4285b4e41e16f32730e9, type: 3}
+    SpImage: {fileID: 21300000, guid: 26a8c12ed1d84d01ac5436c52a9f2d11, type: 3}
+    RuImage: {fileID: 21300000, guid: 907dbf703d224d1fa373ea923a6ce381, type: 3}
+  - type: 10
+    JpImage: {fileID: 21300000, guid: 54d0b903cad64e21885ecd2ad32e6008, type: 3}
+    EnImage: {fileID: 21300000, guid: 54d0b903cad64e21885ecd2ad32e6008, type: 3}
+    CnImage: {fileID: 21300000, guid: 54d0b903cad64e21885ecd2ad32e6008, type: 3}
+    KoImage: {fileID: 21300000, guid: 54d0b903cad64e21885ecd2ad32e6008, type: 3}
+    TwImage: {fileID: 21300000, guid: 54d0b903cad64e21885ecd2ad32e6008, type: 3}
+    VnImage: {fileID: 21300000, guid: d55cce1c473b434281c085a1a2469ac9, type: 3}
+    FrImage: {fileID: 21300000, guid: d57ebc2348b44e5f898e24a3c6bf4e29, type: 3}
+    ItImage: {fileID: 21300000, guid: 1f1654ee3e1548cb9ab3e7e50a837a18, type: 3}
+    GeImage: {fileID: 21300000, guid: 767e8db3d02c4eb58166a89b40a6df3d, type: 3}
+    SpImage: {fileID: 21300000, guid: db61defc3a2b40f0bc1c2eb58800d869, type: 3}
+    RuImage: {fileID: 21300000, guid: 4b932527517d4e0894f38c0d1df8dd3b, type: 3}
+  - type: 11
+    JpImage: {fileID: 21300000, guid: c34d25cff58d4e04a09fc3e739842a2d, type: 3}
+    EnImage: {fileID: 21300000, guid: c59615cf692046d18ce74e0fc2ef2b20, type: 3}
+    CnImage: {fileID: 21300000, guid: a0da8f64581f4846a309b97f110016ea, type: 3}
+    KoImage: {fileID: 21300000, guid: f39b4e0d500e4f39bf600114522c5eb1, type: 3}
+    TwImage: {fileID: 21300000, guid: 09d64cd5bebb43e3ad2b45aba85e6499, type: 3}
+    VnImage: {fileID: 21300000, guid: 711b534ede5d4f49983770946f8b066f, type: 3}
+    FrImage: {fileID: 21300000, guid: 50dfc93ec05d4522af586580d212b37d, type: 3}
+    ItImage: {fileID: 21300000, guid: cb2c946931db4d01be41ec682104f238, type: 3}
+    GeImage: {fileID: 21300000, guid: 6f33dc9af0594629b66f42b0019875bf, type: 3}
+    SpImage: {fileID: 21300000, guid: 230fbba6af8c472499f2c6496f24036e, type: 3}
+    RuImage: {fileID: 21300000, guid: f8eec0886ab64f609fef6f54cd696dce, type: 3}
+  - type: 12
+    JpImage: {fileID: 21300000, guid: 69f0f144bc8b4c0eb80c5271601fa9cb, type: 3}
+    EnImage: {fileID: 21300000, guid: b1cb64f3972a4c92a9145a3cf5a14936, type: 3}
+    CnImage: {fileID: 21300000, guid: 15cab8a3b7164312a7f66a3a0e39fe91, type: 3}
+    KoImage: {fileID: 21300000, guid: 2138605a6e9d421c855e20d470771366, type: 3}
+    TwImage: {fileID: 21300000, guid: 714b3dccc4e74f2ca0d1926301e1ba80, type: 3}
+    VnImage: {fileID: 21300000, guid: f600afbf90594ac39ccab83e9d2dbbe8, type: 3}
+    FrImage: {fileID: 21300000, guid: c6b420f53c624115a015a3a9ad1cd400, type: 3}
+    ItImage: {fileID: 21300000, guid: 1a42f06ad63649729f064a592d66a4ee, type: 3}
+    GeImage: {fileID: 21300000, guid: 8fd57b203ee84a61b051e1b1a742a5ec, type: 3}
+    SpImage: {fileID: 21300000, guid: d7f99324f6b94fd0b2b524b723f73e7f, type: 3}
+    RuImage: {fileID: 21300000, guid: c4fcb1231f0342719fb286523ddeca40, type: 3}
+  - type: 13
+    JpImage: {fileID: 21300000, guid: c8d3e600cf5a44e585fe392dc3b7bac3, type: 3}
+    EnImage: {fileID: 21300000, guid: 66b28a5a3eac4175857b3d39d298a6ff, type: 3}
+    CnImage: {fileID: 21300000, guid: d61ccb8755c54533a8effb2a1ed546bc, type: 3}
+    KoImage: {fileID: 21300000, guid: 8958a0bdbaf2486eb4da748f7d9ee3bf, type: 3}
+    TwImage: {fileID: 21300000, guid: 490f789366ba454bb37e2b8f53bd4cf7, type: 3}
+    VnImage: {fileID: 21300000, guid: 33e2a888b4fd426ebce203d316c94793, type: 3}
+    FrImage: {fileID: 21300000, guid: c621fb128c534972866dcb7375fc1752, type: 3}
+    ItImage: {fileID: 21300000, guid: 1797eaecaf1a487e8f97b9ef84820d37, type: 3}
+    GeImage: {fileID: 21300000, guid: 5aea1f155824402890c14be56d8051c4, type: 3}
+    SpImage: {fileID: 21300000, guid: 7d7ec65ce6be442ebd6fd972d6efc849, type: 3}
+    RuImage: {fileID: 21300000, guid: 57680faeb5a64628a1619b8f87d92a5f, type: 3}
+  - type: 15
+    JpImage: {fileID: 21300000, guid: 506ba88826014616bf637a9f68addfba, type: 3}
+    EnImage: {fileID: 21300000, guid: 506ba88826014616bf637a9f68addfba, type: 3}
+    CnImage: {fileID: 21300000, guid: 506ba88826014616bf637a9f68addfba, type: 3}
+    KoImage: {fileID: 21300000, guid: 506ba88826014616bf637a9f68addfba, type: 3}
+    TwImage: {fileID: 21300000, guid: 506ba88826014616bf637a9f68addfba, type: 3}
+    VnImage: {fileID: 21300000, guid: 3d9320e9a7c74ebfae2467d66568b847, type: 3}
+    FrImage: {fileID: 21300000, guid: 41a6ec177e164ddcaaa9277203d2132b, type: 3}
+    ItImage: {fileID: 21300000, guid: 55fc47e7265748e3924240f594e5b005, type: 3}
+    GeImage: {fileID: 21300000, guid: 3eac5b60c04e4c5ba0d92b4c1f83e093, type: 3}
+    SpImage: {fileID: 21300000, guid: ffef77c27e414bb496e10d6ea415ceb9, type: 3}
+    RuImage: {fileID: 21300000, guid: ee5a4c115f4b457f93fbc8a0aca0348b, type: 3}
+  - type: 16
+    JpImage: {fileID: 21300000, guid: 9a307dd494a744e4b942519239d86da4, type: 3}
+    EnImage: {fileID: 21300000, guid: 9a307dd494a744e4b942519239d86da4, type: 3}
+    CnImage: {fileID: 21300000, guid: 9a307dd494a744e4b942519239d86da4, type: 3}
+    KoImage: {fileID: 21300000, guid: 9a307dd494a744e4b942519239d86da4, type: 3}
+    TwImage: {fileID: 21300000, guid: 9a307dd494a744e4b942519239d86da4, type: 3}
+    VnImage: {fileID: 21300000, guid: 080ac6f2eb5c42a1862ff5d932aaec99, type: 3}
+    FrImage: {fileID: 21300000, guid: 1424899b7eb5434887bcb4fe2b2705f0, type: 3}
+    ItImage: {fileID: 21300000, guid: 3dc17d1097ef418ca8aacc20e5524c03, type: 3}
+    GeImage: {fileID: 21300000, guid: af65b956170242d78ae6829c151c600d, type: 3}
+    SpImage: {fileID: 21300000, guid: 421ec588c4cf4a719d4a1030740c5804, type: 3}
+    RuImage: {fileID: 21300000, guid: 3c58f47dfc964d3e915395530260182c, type: 3}
+  - type: 14
+    JpImage: {fileID: 21300000, guid: b6666ef5eb444c339853e441a67661d4, type: 3}
+    EnImage: {fileID: 21300000, guid: d28b4a5da99c4a3696357abc9ffde76f, type: 3}
+    CnImage: {fileID: 21300000, guid: 2fdf8c702f8e46d5925a03378580eacb, type: 3}
+    KoImage: {fileID: 21300000, guid: c6c7b7b5ab8e4622a3ae2d9c965ad99b, type: 3}
+    TwImage: {fileID: 21300000, guid: d2f3dde7e5514897b686fb6a396ae236, type: 3}
+    VnImage: {fileID: 21300000, guid: 0646c97b52d64b30878e9ad698bea642, type: 3}
+    FrImage: {fileID: 21300000, guid: e5ba4bea4a234669bfbb91627e52b580, type: 3}
+    ItImage: {fileID: 21300000, guid: db442b79dd924768b0b98eef927ed57e, type: 3}
+    GeImage: {fileID: 21300000, guid: 16459022b84b4772bb244d14094ceace, type: 3}
+    SpImage: {fileID: 21300000, guid: 3dea7f3385da4e29b41288c7034acebe, type: 3}
+    RuImage: {fileID: 21300000, guid: e8db8dc2485b464392022473ff169a96, type: 3}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: a534d568ce6346c348e0ab85d8e70dcb.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: a534d568ce6346c348e0ab85d8e70dcb.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 34b6aa1c998bf4f47b944c6fd2a1737c
+  m_SerializeEntries:
+  - m_GUID: 9d28a1854a4b4570a51e94108399df07
+    m_Address: Assets/Resources/_NGO/FunArts/Pi/@yuyukyun.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 101d9a706203a7646a1f393e38dadd2a, type: 2}
+    - {fileID: 11400000, guid: 83ff2124637c9774aa9a450d23caa9e7, type: 2}

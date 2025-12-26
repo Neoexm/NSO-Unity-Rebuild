@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: bcac2a3ae6dc2abf9dcc09b89b7c0702.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: bcac2a3ae6dc2abf9dcc09b89b7c0702.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 98d7fc29bb6505d40a2795d770c1c297
+  m_SerializeEntries:
+  - m_GUID: daf599a0efe84398b9b4e7ca92d45f9f
+    m_Address: Assets/Images/stream_cho_balanceball_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d63c16b5c2f84d64bc664e636855479e
+    m_Address: Assets/Images/stream_cho_balanceball_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ae7527f56774ff8a99b7cd37d9f970f
+    m_Address: Assets/Images/stream_cho_balanceball_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec43d62db4834ad1a3e38d94d8332058
+    m_Address: Assets/Images/stream_cho_balanceball_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5688e2eee9334935a15908c84cb953ef
+    m_Address: Assets/Images/stream_cho_balanceball_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad633368066e4de08b4218405c5bbce5
+    m_Address: Assets/Images/stream_cho_balanceball_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2247d755e68a4b83b2e4f1b5d8a27400
+    m_Address: Assets/Images/stream_cho_balanceball_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a5b670e94b341e6a7ff4e9d2ee11a73
+    m_Address: Assets/Images/stream_cho_balanceball_007.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b59a7f0bd6e64d16b38e93501a940bc7
+    m_Address: Assets/Images/stream_cho_balanceball_008.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 773a7a7d53e542e39fe39556a53b83d3
+    m_Address: Assets/Images/stream_cho_balanceball_009.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2411df9363474276aded0fd26d3b9681
+    m_Address: Assets/Images/stream_cho_balanceball_010.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1673d171226f49b2b1f47efd64be02b6
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Cho/stream_cho_balanceball/stream_cho_balanceball.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 501bd9ef7f608794eb246db5d853cb37, type: 2}
+    - {fileID: 11400000, guid: cc89c1df849ec6a4b828f20f7af457f1, type: 2}

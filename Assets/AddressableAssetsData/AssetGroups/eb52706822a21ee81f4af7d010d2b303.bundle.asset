@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: eb52706822a21ee81f4af7d010d2b303.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: eb52706822a21ee81f4af7d010d2b303.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 6be0436a9980c794fa8e4fba717d9b4c
+  m_SerializeEntries:
+  - m_GUID: 53a14a332d0e460eac90930b08053ecd
+    m_Address: Assets/Images/stream_cho_crying_angry_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dbe7bb503fc84e54a730c69c08636ed5
+    m_Address: Assets/Images/stream_cho_crying_angry_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 511b96a30c2148168f6318294fe214bd
+    m_Address: Assets/Images/stream_cho_crying_angry_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 913915dc822545598f3b96c31d2dba5d
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Cho/stream_cho_crying_angry/stream_cho_crying_angry.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 71af3db2d3ca1ea44bee3516397fd1c4, type: 2}
+    - {fileID: 11400000, guid: a27e71faa793b81428e1961ed52ce491, type: 2}

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: ba79f907b1ea2a08d8b97e9de48aa9a4.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: ba79f907b1ea2a08d8b97e9de48aa9a4.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: dfc8dcc4d8de15d449d1bd4fb433efaf
+  m_SerializeEntries:
+  - m_GUID: 25482576d8704a95858181c4d7322ab7
+    m_Address: Assets/Images/stream_cho_asmr7_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5fc7e90694e549268e45c7d7fc65e849
+    m_Address: Assets/Images/stream_cho_asmr7_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e46ec9003977490581b9fe6b5d0a4c4a
+    m_Address: Assets/Images/stream_cho_asmr7_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b7f8a619afb4c169ae656379b783d8b
+    m_Address: Assets/Images/stream_cho_asmr7_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbb19b014a674f449d3ee223339ade15
+    m_Address: Assets/Images/stream_cho_asmr7_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e9e90481fea4529b4b364717fca756c
+    m_Address: Assets/Images/stream_cho_asmr7_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24add1d4cc414b9494373e15afc364b1
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Cho/stream_cho_asmr7/stream_cho_asmr7.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 4c899d6e9801f984eaf0759d431b1961, type: 2}
+    - {fileID: 11400000, guid: efd1a9e1958c6e54bafe9c7cd01f4dbe, type: 2}

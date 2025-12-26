@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 1c988bfa35b6ca9cd9be78853f295e6b.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 1c988bfa35b6ca9cd9be78853f295e6b.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: d16c983e4fe867f4eb667135fa6dc052
+  m_SerializeEntries:
+  - m_GUID: b43d4f5e6bc746ce84f39f7396bb4ef1
+    m_Address: Assets/Images/stream_cho_kyouso5_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 432ace2188e547b5a46d3e25c9595a60
+    m_Address: Assets/Images/stream_cho_kyouso5_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a37fa631649149ac86cc5fc21dc888e0
+    m_Address: Assets/Images/stream_cho_kyouso5_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74483197e1f0471cb1b3ebf4a6ccf90b
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Cho/stream_cho_kyouso5/stream_cho_kyouso5.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 07060586f9af6ca468e6ecb371e7a240, type: 2}
+    - {fileID: 11400000, guid: eef96df7c4594e5478daf593b9061928, type: 2}

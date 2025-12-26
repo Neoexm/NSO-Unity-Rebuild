@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 2ef4956e91b8a67f3a9e059220e44a19.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 2ef4956e91b8a67f3a9e059220e44a19.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 229e548752aa0604a932394c73502455
+  m_SerializeEntries:
+  - m_GUID: c154093bce914b88a8cfb6b4fdbc13c6
+    m_Address: Assets/Resources/_NGO/_Designer/Images/TweetPhoto/Jinbocho_SDIM1785.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 8419b8e70418cba478f90ccae8f7a2a0, type: 2}
+    - {fileID: 11400000, guid: 2c1a56f3996e0cc42aa0b95dbc74e572, type: 2}

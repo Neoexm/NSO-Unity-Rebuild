@@ -1,0 +1,1696 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c14564dff426e9e288dcf2c56e478e52, type: 3}
+  m_Name: "SoundMaster"
+  m_EditorClassIdentifier: 
+  SoundList:
+  - Id: "BGM_endng_normal"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: cbfb16323612472fa436567860b0ed3c, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_event_kincho"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: acb57c61517d4d98b52a77d59a34b8dc, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_InternetOverdose"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 4a143afa07a44d0e8f8b56c50c8f6191, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_InternetOverdose8bit"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 3dd4ce24debc4b0b8d4717f5a56084e4, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_mainloop_emoarranged"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 92d8095e5e194225b1e0cb8ee7b98051, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_mainloop_gedarranged"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 49d1e40df4024ee88998c2e92a6cf1a6, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_mainloop_happyarranged"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 55e6a39c138b4019b6318e74c48872b9, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_mainloop_kenjo"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 430b5ae1a99d44cb80294a7f5714d359, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_mainloop_middle"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 58a327f95bce4264be9bee73dd1a60a1, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_mainloop_normal"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: f409b169a27249268cafecfe1679f79f, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_mainloop_normaledarranged"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: c09f4b2649cc4a92983ad63470514046, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_mainloop_shuban"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 38cd958bf1194d16b73fc4c889c9fea7, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_mainloop_yami"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 5c6b317500294cf7ad956823c1d6c889, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_OP_PV"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: aaa2f88b92d54ad8a91f7f80baf20521, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_OP_PVshort"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 80eb525f248f4c2f8b2856d57bc91d95, type: 3}
+    Category: "BGM_LOUD"
+    VolumeType: 0
+  - Id: "BGM_chime"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: add9142833a745d7853e13317c0d7857, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_ending_ginga"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: dd06541c6ff24c6d8ed7b4887c8b8060, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_ending_grand"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: bef886a72e314fceb4a8a9da013475be, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_ending_ideon"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 3a7164bc1d6944a1a4f907d69564c7c4, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_event_emo"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 290a7bcfbf844501a353f06b6fb6372b, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_event_happy"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: c34dc22a3f65451184c8dd15817ab718, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_heartbeat"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 12a25bc5969748b9ab29e8ecd2942894, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_horrornoise_A"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: b1067f5abbe044cabfe106ef6f8cdb1f, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_horrornoise_B"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 6ee0e7f0b6a94c51afb58584def403d6, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_internetoverdose_offvocal"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 9c8996f7d7084427b7b051994f968172, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_internetoverdose_offvocal_sabi"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 2e4ea81b99ec48128c2b2013199cb3c5, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_Train"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 41b64c08036648939ac643f3a21d189d, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_wind"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: d784da1a343d4f06a1e12f463e438f14, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_zarazaranoise_lv1"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: e99cdaeb5888424997fcbbe546bc6f26, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_zarazaranoise_lv2"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: cbb2212aaa50438694453c6d0de8ab89, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_zarazaranoise_lv3"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 4f101b7f6449455cbf394cd6bc658153, type: 3}
+    Category: "BGM_REGULAR"
+    VolumeType: 1
+  - Id: "BGM_ending_dead"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 20c826cb43e044818b69c202b5585dcd, type: 3}
+    Category: "BGM_SMALL"
+    VolumeType: 2
+  - Id: "BGM_ending_kenjo"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: 84c34330031846bf8e1816e886dab45e, type: 3}
+    Category: "BGM_SMALL"
+    VolumeType: 2
+  - Id: "BGM_event_yami"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: b4967d31465f40598c4e15ee54603562, type: 3}
+    Category: "BGM_SMALL"
+    VolumeType: 2
+  - Id: "CLICK_Click"
+    Music:
+      Id: "CLICK_Click"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Click"
+    Clip: {fileID: 8300000, guid: 51a7af43749a4ee1bfdc0fb794a2b769, type: 3}
+    Category: "CLICK"
+    VolumeType: 3
+  - Id: "SE_Boot"
+    Music:
+      Id: "SE_Boot"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Boot"
+    Clip: {fileID: 8300000, guid: 15b76412d5274662bb5b6fd45a47de4c, type: 3}
+    Category: "SE_LOUD"
+    VolumeType: 0
+  - Id: "SE_gagagagaga"
+    Music:
+      Id: "SE_gagagagaga"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "gagagagaga"
+    Clip: {fileID: 8300000, guid: 9822b04014624e6d9a3b90cae75094c4, type: 3}
+    Category: "SE_LOUD"
+    VolumeType: 0
+  - Id: "SE_zugyaaaann"
+    Music:
+      Id: "SE_zugyaaaann"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "zugyaaaann"
+    Clip: {fileID: 8300000, guid: db576939b9c9404da90b89ff913f06c8, type: 3}
+    Category: "SE_LOUD"
+    VolumeType: 0
+  - Id: "SE_BIOS_HDD"
+    Music:
+      Id: "SE_BIOS_HDD"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "BIOS_HDD"
+    Clip: {fileID: 8300000, guid: 14c517aa10bd435c8420ef55a8845bbb, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_BIOS_piko"
+    Music:
+      Id: "SE_BIOS_piko"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "BIOS_piko"
+    Clip: {fileID: 8300000, guid: 97e6e08eca9b45359552bc22c82f493a, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_bluescreen"
+    Music:
+      Id: "SE_bluescreen"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "bluescreen"
+    Clip: {fileID: 8300000, guid: 28050315ccc044bf96052d9ef7e5eaf1, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_Boot_Caution"
+    Music:
+      Id: "SE_Boot_Caution"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Boot_Caution"
+    Clip: {fileID: 8300000, guid: a50746ea95574dcd91372132da12fa38, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_bugo"
+    Music:
+      Id: "SE_bugo"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "bugo"
+    Clip: {fileID: 8300000, guid: 03711741e71a4df4957fb589cae963b6, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_busuri"
+    Music:
+      Id: "SE_busuri"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "busuri"
+    Clip: {fileID: 8300000, guid: 7b31c37d8d1c4446b98f9f3397207121, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_chari"
+    Music:
+      Id: "SE_chari"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "chari"
+    Clip: {fileID: 8300000, guid: 927ed76a2dcb4cfb8fc2e2da16e821c7, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_charin"
+    Music:
+      Id: "SE_charin"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "charin"
+    Clip: {fileID: 8300000, guid: da8b774578294867bd9ff4e546448bb0, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_chime"
+    Music:
+      Id: "SE_chime"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "chime"
+    Clip: {fileID: 8300000, guid: e72414a06cd44fbf8060d21afb21ce67, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_chime_horror"
+    Music:
+      Id: "SE_chime_horror"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "chime_horror"
+    Clip: {fileID: 8300000, guid: e69d7bf3c2774868b44d443a6e8dad2f, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_click_error"
+    Music:
+      Id: "SE_click_error"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "click_error"
+    Clip: {fileID: 8300000, guid: ff567866bd304c1a93749ad84464267d, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_command_execute"
+    Music:
+      Id: "SE_command_execute"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "command_execute"
+    Clip: {fileID: 8300000, guid: cfb5748cbc8540a39672200206d27744, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_day_start"
+    Music:
+      Id: "SE_day_start"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "day_start"
+    Clip: {fileID: 8300000, guid: be351523f0b345379760d366f8e60f07, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_Dialog"
+    Music:
+      Id: "SE_Dialog"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Dialog"
+    Clip: {fileID: 8300000, guid: 6e12d0d7702c4de387c9e7d5309d9b84, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_dogogo"
+    Music:
+      Id: "SE_dogogo"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "dogogo"
+    Clip: {fileID: 8300000, guid: 2a548ab2ec0443fab13aa379032019bd, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_dosa"
+    Music:
+      Id: "SE_dosa"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "dosa"
+    Clip: {fileID: 8300000, guid: 67d6b90a35de4b15ba5f4fd7e4dfaf63, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_endHaishin"
+    Music:
+      Id: "SE_endHaishin"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "endHaishin"
+    Clip: {fileID: 8300000, guid: 1feb815b74b2494ea1370d56d02105e8, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_Error"
+    Music:
+      Id: "SE_Error"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Error"
+    Clip: {fileID: 8300000, guid: 0f9330d396664022ad1c75d799b11f71, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_faan"
+    Music:
+      Id: "SE_faan"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "faan"
+    Clip: {fileID: 8300000, guid: 290d191289674d8bb2e17773a52febba, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_gamePlay"
+    Music:
+      Id: "SE_gamePlay"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "gamePlay"
+    Clip: {fileID: 8300000, guid: 2cb6dbcdab9a471b94c0342c87156824, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_game_start"
+    Music:
+      Id: "SE_game_start"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "game_start"
+    Clip: {fileID: 8300000, guid: 181a78d7fe2c42948c87a4effb33ea70, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_gosogoso"
+    Music:
+      Id: "SE_gosogoso"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "gosogoso"
+    Clip: {fileID: 8300000, guid: 1623f9fcb1934683a7054c387a7a1b88, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_haisin_superchat"
+    Music:
+      Id: "SE_haisin_superchat"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "haisin_superchat"
+    Clip: {fileID: 8300000, guid: 3222d94992c94e54a3340b9238322fcc, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_happydeai"
+    Music:
+      Id: "SE_happydeai"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "happydeai"
+    Clip: {fileID: 8300000, guid: a3e5c3d2d9a24ab891dc4ee2708c526b, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_heartbeat"
+    Music:
+      Id: "SE_heartbeat"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "heartbeat"
+    Clip: {fileID: 8300000, guid: f37a7b1964474e06ae35319c02f608d6, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_horrornoise_A"
+    Music:
+      Id: "SE_horrornoise_A"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "horrornoise_A"
+    Clip: {fileID: 8300000, guid: 3ff5a2fa70b144c1ab763030c50366f1, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_horrornoise_B"
+    Music:
+      Id: "SE_horrornoise_B"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "horrornoise_B"
+    Clip: {fileID: 8300000, guid: c6059134db5d4dfd98a0eff3c228d9a8, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_ideonSound"
+    Music:
+      Id: "SE_ideonSound"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "ideonSound"
+    Clip: {fileID: 8300000, guid: 73e897777e5740269325ab5ac60c0907, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_jine_recieve"
+    Music:
+      Id: "SE_jine_recieve"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "jine_recieve"
+    Clip: {fileID: 8300000, guid: b3d4b74c9588498794cf64267d25c08a, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_jine_send_stamp"
+    Music:
+      Id: "SE_jine_send_stamp"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "jine_send_stamp"
+    Clip: {fileID: 8300000, guid: 40c16119eb154f59a40de3b109bcee7b, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_kachan"
+    Music:
+      Id: "SE_kachan"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "kachan"
+    Clip: {fileID: 8300000, guid: 382665d7264349819bd1f7f150ec5f2f, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_kakiin"
+    Music:
+      Id: "SE_kakiin"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "kakiin"
+    Clip: {fileID: 8300000, guid: 9a169bc3d8e344a982345a148b4910a2, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_kakin"
+    Music:
+      Id: "SE_kakin"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "kakin"
+    Clip: {fileID: 8300000, guid: b95cedefc71d4ebebf86bcfd8b6ff90f, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_kari"
+    Music:
+      Id: "SE_kari"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "kari"
+    Clip: {fileID: 8300000, guid: d62a741603fa446f93ee4279743735e7, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_kiin"
+    Music:
+      Id: "SE_kiin"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "kiin"
+    Clip: {fileID: 8300000, guid: f1b439e37eaf4e9c9423ba77242bd9be, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_kinkira"
+    Music:
+      Id: "SE_kinkira"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "kinkira"
+    Clip: {fileID: 8300000, guid: ce8d46dcbc93460c977dde115471fbb7, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_kirarin"
+    Music:
+      Id: "SE_kirarin"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "kirarin"
+    Clip: {fileID: 8300000, guid: 140e9d7088ab42e983a4a53db4abb756, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_kuraiSelect"
+    Music:
+      Id: "SE_kuraiSelect"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "kuraiSelect"
+    Clip: {fileID: 8300000, guid: 3cc46ffedd604c4b91047ec95a133c81, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_LINE_Call"
+    Music:
+      Id: "SE_LINE_Call"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "LINE_Call"
+    Clip: {fileID: 8300000, guid: 3f42b0ed1bf94788adbc2057eaa600f1, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_Log_In"
+    Music:
+      Id: "SE_Log_In"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Log_In"
+    Clip: {fileID: 8300000, guid: 6ec49306d0064482b9eca574375d595d, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_Mail"
+    Music:
+      Id: "SE_Mail"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Mail"
+    Clip: {fileID: 8300000, guid: 56796465d08a4f8ca4721d75a1d367a0, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_nadenade_1"
+    Music:
+      Id: "SE_nadenade_1"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "nadenade_1"
+    Clip: {fileID: 8300000, guid: bc8bc7971baf48a088b163a2c36bb2ed, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_nadenade_2"
+    Music:
+      Id: "SE_nadenade_2"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "nadenade_2"
+    Clip: {fileID: 8300000, guid: 0ba1347542a54987baa339b4e879fbb7, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_Notification"
+    Music:
+      Id: "SE_Notification"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Notification"
+    Clip: {fileID: 8300000, guid: 9d1ae0628dec404da47495a813e7568f, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_Odekake_zazaza"
+    Music:
+      Id: "SE_Odekake_zazaza"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Odekake_zazaza"
+    Clip: {fileID: 8300000, guid: 29a0a35235d949a8bbe2694b76b5ae2e, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_per"
+    Music:
+      Id: "SE_per"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "per"
+    Clip: {fileID: 8300000, guid: 5201b3495f3844f4b6c1fd2ab8b69acc, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_per2"
+    Music:
+      Id: "SE_per2"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "per2"
+    Clip: {fileID: 8300000, guid: d6a4f56d5cfd40c18d017fda28583994, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_peropero"
+    Music:
+      Id: "SE_peropero"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "peropero"
+    Clip: {fileID: 8300000, guid: 5a834f027a9f433d8b6cb844a4762151, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_peroperoperp"
+    Music:
+      Id: "SE_peroperoperp"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "peroperoperp"
+    Clip: {fileID: 8300000, guid: 9e457015c2cb4691818f6c7a524e180d, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_pien"
+    Music:
+      Id: "SE_pien"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "pien"
+    Clip: {fileID: 8300000, guid: b53256890a0a44fa976b76645414834b, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_pill_degedege"
+    Music:
+      Id: "SE_pill_degedege"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "pill_degedege"
+    Clip: {fileID: 8300000, guid: 3390b3bf71c344a7a20fd5b13f257832, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_pill_dokudoku"
+    Music:
+      Id: "SE_pill_dokudoku"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "pill_dokudoku"
+    Clip: {fileID: 8300000, guid: a08a767dee5b48028cac059ea62ec93d, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_pill_guiiin"
+    Music:
+      Id: "SE_pill_guiiin"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "pill_guiiin"
+    Clip: {fileID: 8300000, guid: 6d50fba29b3543938e17e39c196a3bef, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_pill_poyoyoyo"
+    Music:
+      Id: "SE_pill_poyoyoyo"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "pill_poyoyoyo"
+    Clip: {fileID: 8300000, guid: 18471bf43be64cf7a6187d082a2289d2, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_pill_zarazara"
+    Music:
+      Id: "SE_pill_zarazara"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "pill_zarazara"
+    Clip: {fileID: 8300000, guid: 38e87ff545c847abad27b19ddbebf789, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_piporo"
+    Music:
+      Id: "SE_piporo"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "piporo"
+    Clip: {fileID: 8300000, guid: f78bd7f1cb784f5f9025452a48b35c71, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_pirodown"
+    Music:
+      Id: "SE_pirodown"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "pirodown"
+    Clip: {fileID: 8300000, guid: 1c9ed1011a694a17b10568f71ec35a04, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_piyo"
+    Music:
+      Id: "SE_piyo"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "piyo"
+    Clip: {fileID: 8300000, guid: ab583429681443209389d9ffa200026f, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_poko"
+    Music:
+      Id: "SE_poko"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "poko"
+    Clip: {fileID: 8300000, guid: ca56dd24981f42d1a3655d6f95fce444, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_pop_tooltip"
+    Music:
+      Id: "SE_pop_tooltip"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "pop_tooltip"
+    Clip: {fileID: 8300000, guid: 7dfc061e74764415b0caa1e0d41cb0e2, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_pop_tutorial"
+    Music:
+      Id: "SE_pop_tutorial"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "pop_tutorial"
+    Clip: {fileID: 8300000, guid: 1abf742817354f2f869f328721ccb2ef, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_purudown"
+    Music:
+      Id: "SE_purudown"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "purudown"
+    Clip: {fileID: 8300000, guid: 86cbf11d943f4f308269aa77776df825, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_renewal"
+    Music:
+      Id: "SE_renewal"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "renewal"
+    Clip: {fileID: 8300000, guid: 630147e095734a47bfdd8e7d3973a1fb, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_result_start"
+    Music:
+      Id: "SE_result_start"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "result_start"
+    Clip: {fileID: 8300000, guid: 04073e2e6b724289bf8c631b9514ef61, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_sayonalast"
+    Music:
+      Id: "SE_sayonalast"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "sayonalast"
+    Clip: {fileID: 8300000, guid: 3c9cda78f4f24963ac8bd4e861551d9d, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_serihu_sanjou_jp"
+    Music:
+      Id: "SE_serihu_sanjou_jp"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "serihu_sanjou_jp"
+    Clip: {fileID: 8300000, guid: 46bc2696abf940c886673a8dc2f48c48, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_serihu_sine_cn"
+    Music:
+      Id: "SE_serihu_sine_cn"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "serihu_sine_cn"
+    Clip: {fileID: 8300000, guid: 16a7b9980f924db78a0d9dc52f574f59, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_serihu_sine_en"
+    Music:
+      Id: "SE_serihu_sine_en"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "serihu_sine_en"
+    Clip: {fileID: 8300000, guid: ab5388f5927e404ba80100231c6d8c84, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_serihu_sine_jp"
+    Music:
+      Id: "SE_serihu_sine_jp"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "serihu_sine_jp"
+    Clip: {fileID: 8300000, guid: 228744b5099243ccb43bb3f262c8576b, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_serihu_uhuhu"
+    Music:
+      Id: "SE_serihu_uhuhu"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "serihu_uhuhu"
+    Clip: {fileID: 8300000, guid: b68f2bc9d75e4729a0c3e38a1836c156, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_sippai"
+    Music:
+      Id: "SE_sippai"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "sippai"
+    Clip: {fileID: 8300000, guid: 394475b0da09446ead4c2854f93f50e8, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_status_down"
+    Music:
+      Id: "SE_status_down"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "status_down"
+    Clip: {fileID: 8300000, guid: 82d2e3a65ad547a7948b8a3387b34f6c, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_status_showdiff"
+    Music:
+      Id: "SE_status_showdiff"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "status_showdiff"
+    Clip: {fileID: 8300000, guid: 58037fdfdb5e41a4bc2ba5513f564f96, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_status_up"
+    Music:
+      Id: "SE_status_up"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "status_up"
+    Clip: {fileID: 8300000, guid: cfd28f62ae404d8988e95d5eab188191, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_stress_down"
+    Music:
+      Id: "SE_stress_down"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "stress_down"
+    Clip: {fileID: 8300000, guid: 5a80946cf047455da0cc815c0269b1d3, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_stress_up_lv1"
+    Music:
+      Id: "SE_stress_up_lv1"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "stress_up_lv1"
+    Clip: {fileID: 8300000, guid: 9fd21f24b7b34b17b1019f0ac871491e, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_stress_up_lv2"
+    Music:
+      Id: "SE_stress_up_lv2"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "stress_up_lv2"
+    Clip: {fileID: 8300000, guid: 6bb2c39d675348bea7675fe5b901e334, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_stress_up_lv3"
+    Music:
+      Id: "SE_stress_up_lv3"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "stress_up_lv3"
+    Clip: {fileID: 8300000, guid: affedd725d27480ea55ba9cf5c59bf70, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_takepill_lv1"
+    Music:
+      Id: "SE_takepill_lv1"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "takepill_lv1"
+    Clip: {fileID: 8300000, guid: dff03eac9e39477e8702e2e8f0397915, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_takepill_lv2"
+    Music:
+      Id: "SE_takepill_lv2"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "takepill_lv2"
+    Clip: {fileID: 8300000, guid: c4611decae8f4eb7a1e2668cd5810e44, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_takepill_lv3"
+    Music:
+      Id: "SE_takepill_lv3"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "takepill_lv3"
+    Clip: {fileID: 8300000, guid: dd8654d71a53416b9c9bfed751207939, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_takepill_lv4"
+    Music:
+      Id: "SE_takepill_lv4"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "takepill_lv4"
+    Clip: {fileID: 8300000, guid: 0e71abc473d04f5cbb72d86f0fedfbdb, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_Tetehen"
+    Music:
+      Id: "SE_Tetehen"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Tetehen"
+    Clip: {fileID: 8300000, guid: 9acb30cd621343ba89d4aad677049a03, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_Trash"
+    Music:
+      Id: "SE_Trash"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "Trash"
+    Clip: {fileID: 8300000, guid: f491234d8ccf4cc89f2984c53fafedb1, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_tweet_change_top"
+    Music:
+      Id: "SE_tweet_change_top"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "tweet_change_top"
+    Clip: {fileID: 8300000, guid: d2c117dbc35940bb868a6aaeb747ce6c, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_tweet_kusorep"
+    Music:
+      Id: "SE_tweet_kusorep"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "tweet_kusorep"
+    Clip: {fileID: 8300000, guid: 5c0c0fd583254a1d8c24960781ad2a48, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_tweet_load"
+    Music:
+      Id: "SE_tweet_load"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "tweet_load"
+    Clip: {fileID: 8300000, guid: ac6d18d3377649cabe36839c9be0e5e8, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_twitter"
+    Music:
+      Id: "SE_twitter"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "twitter"
+    Clip: {fileID: 8300000, guid: f7bb500ebe3c4d928424635bc603601c, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_wind"
+    Music:
+      Id: "SE_wind"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "wind"
+    Clip: {fileID: 8300000, guid: bdbdb2717da94fe8b9d01b702c903a1e, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_window_close"
+    Music:
+      Id: "SE_window_close"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "window_close"
+    Clip: {fileID: 8300000, guid: 12dd4e98ddfb488482c525eb86058c85, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_wow"
+    Music:
+      Id: "SE_wow"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "wow"
+    Clip: {fileID: 8300000, guid: 0a96bbb1125743e29677854d145c7a45, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_yokan"
+    Music:
+      Id: "SE_yokan"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "yokan"
+    Clip: {fileID: 8300000, guid: dc14c299cc1f437496c86f68e33f9ca8, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_zarazaranoise_lv1"
+    Music:
+      Id: "SE_zarazaranoise_lv1"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "zarazaranoise_lv1"
+    Clip: {fileID: 8300000, guid: bba0746201584e9c90eb534b484aa80f, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_zarazaranoise_lv2"
+    Music:
+      Id: "SE_zarazaranoise_lv2"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "zarazaranoise_lv2"
+    Clip: {fileID: 8300000, guid: 062739ff62a04d6eb7ef36600af177e1, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_zarazaranoise_lv3"
+    Music:
+      Id: "SE_zarazaranoise_lv3"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "zarazaranoise_lv3"
+    Clip: {fileID: 8300000, guid: 37f1ba5e127b4c9e869b4ce565317524, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_zubaba"
+    Music:
+      Id: "SE_zubaba"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "zubaba"
+    Clip: {fileID: 8300000, guid: c5637e26121542fbbb30f242bbb11f7b, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_zubasi"
+    Music:
+      Id: "SE_zubasi"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "zubasi"
+    Clip: {fileID: 8300000, guid: aff40c182c3a46208b15616402f72ece, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_zubazuba"
+    Music:
+      Id: "SE_zubazuba"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "zubazuba"
+    Clip: {fileID: 8300000, guid: 8e51562fdfe742ff8ff7b0c7929247b0, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_zugo"
+    Music:
+      Id: "SE_zugo"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "zugo"
+    Clip: {fileID: 8300000, guid: d1272f410b1f4e4ca647182b4b1bf094, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_zugozugozugo"
+    Music:
+      Id: "SE_zugozugozugo"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "zugozugozugo"
+    Clip: {fileID: 8300000, guid: fe05917cb74143d7b139fb1b9ff57590, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "SE_zusasa"
+    Music:
+      Id: "SE_zusasa"
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: "zusasa"
+    Clip: {fileID: 8300000, guid: 70d704866c3943a39ccf607fa47e0d76, type: 3}
+    Category: "SE_REGULAR"
+    VolumeType: 1
+  - Id: "BANK_bank"
+    Music:
+      Id: 
+      Index: 0
+      IsPlayable: 0
+      BodyJp: 
+      BodyEn: 
+      BodyCn: 
+      FileName: 
+    Clip: {fileID: 8300000, guid: b4fa7cedf270427d8670058e12d5aa60, type: 3}
+    Category: "BANK"
+    VolumeType: 0
+  MusicTitleList: []

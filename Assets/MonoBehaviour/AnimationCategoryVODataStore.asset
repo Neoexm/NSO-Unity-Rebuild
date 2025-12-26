@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83cbd3c7144cf4522be20078996a408f, type: 3}
+  m_Name: AnimationCategoryVODataStore
+  m_EditorClassIdentifier:
+  loadingType: 1
+  loadingServerUrl:
+  csv: {fileID: 4900000, guid: 343dce4db1dfa1e4ea68605f5d232796, type: 3}
+  items:
+  - id: none
+    iconSprite: {fileID: 21300000, guid: a307f9421c78f8448828b7bd6be5eaea, type: 2}
+    animationCategory: 0
+  - id: normal
+    iconSprite: {fileID: 21300000, guid: 8ec7a284976ce814694cb0a9b6e1b38a, type: 2}
+    animationCategory: 1
+  - id: sensitive
+    iconSprite: {fileID: 21300000, guid: 58004b427824e9e46a0a2affa7c8de59, type: 2}
+    animationCategory: 2
+  - id: emotion
+    iconSprite: {fileID: 21300000, guid: 5e832309135db06418444a80739a9980, type: 2}
+    animationCategory: 3
+  - id: yami
+    iconSprite: {fileID: 21300000, guid: 8c23684f186fa0746acc9560dbc535da, type: 2}
+    animationCategory: 4
+  - id: special
+    iconSprite: {fileID: 21300000, guid: 7b487e2be65a7594db62e3b816b54e79, type: 2}
+    animationCategory: 5
+  - id: action
+    iconSprite: {fileID: 21300000, guid: 3d189d4d9f1af1e4087c2712ff91c0ac, type: 2}
+    animationCategory: 6
+  animationCategoryEnum: {fileID: 11500000, guid: d98c1dd4008f04b2e9800998ecf8427e, type: 3}

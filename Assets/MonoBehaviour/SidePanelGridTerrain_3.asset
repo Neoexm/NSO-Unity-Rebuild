@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd9b66550a4c612d067f60aa687b0338, type: 3}
+  m_Name: SidePanelGridTerrain
+  m_EditorClassIdentifier:
+  active: 1
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0.13
+  twist:
+    m_OverrideState: 1
+    m_Value: 0.09
+  speed:
+    m_OverrideState: 1
+    m_Value: 1.8
+  terrainScale:
+    m_OverrideState: 1
+    m_Value: 0.04
+  sphereColor:
+    m_OverrideState: 1
+    m_Value: {r: 0, g: 0.015625, b: 0.015625, a: 1}
+  lineColor:
+    m_OverrideState: 1
+    m_Value: {r: 0, g: 1, b: 1, a: 1}
+  tilt:
+    m_OverrideState: 1
+    m_Value: 0

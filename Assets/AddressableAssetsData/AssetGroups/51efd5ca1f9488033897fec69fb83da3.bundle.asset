@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 51efd5ca1f9488033897fec69fb83da3.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 51efd5ca1f9488033897fec69fb83da3.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 7fcec496f2f26ff4ea6119dd47aeca7d
+  m_SerializeEntries:
+  - m_GUID: 3a545f887328494f859e5deb5d94ffc7
+    m_Address: Assets/Images/stream_ame_out_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ce4d021027a406fbe850cc8dfb0301c
+    m_Address: Assets/Images/stream_ame_out_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 34a252445ffc4c52b41ed13c60d1fe01
+    m_Address: Assets/Images/stream_ame_out_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6900b24745ef42c9a08da07c3da83422
+    m_Address: Assets/Images/stream_ame_out_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e8d99e27954a433f8931ed04e446ca59
+    m_Address: Assets/Images/stream_ame_out_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 86a14d760ff4490795796a062e13962e
+    m_Address: Assets/Images/stream_ame_out_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e93093ebdc4413cb09e31b72bbfac4a
+    m_Address: Assets/Images/stream_ame_out_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 89d5e8b84d2b48969c63caa40a37f310
+    m_Address: Assets/Images/stream_ame_out_007.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3f10813060b2469788007857c2bf1d37
+    m_Address: Assets/Images/stream_ame_out_008.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5983f1fed8684e9f8d4c10c5e97f32d5
+    m_Address: Assets/Images/stream_ame_out_009.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a004686a1a4d4ab587f99b2d2ee1a5a6
+    m_Address: Assets/Images/stream_ame_out_010.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 774b899bd39442cbbc6175e635925881
+    m_Address: Assets/Images/stream_ame_out_011.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd94e91202a74c82a40d8f1980bafac4
+    m_Address: Assets/Images/stream_ame_out_012.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 084de819779b4d8cbe42d16474ce40d6
+    m_Address: Assets/Images/stream_ame_out_013.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0426d7982d874d37a0c72bf449c5893a
+    m_Address: Assets/Images/stream_ame_out_014.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70ef8b33f3e94ff990c4535ee01c6100
+    m_Address: Assets/Images/stream_ame_out_015.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a722c3f553f465481ca37584b1160e3
+    m_Address: Assets/Images/stream_ame_out_016.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76d2d1c430634fcb80c9c5615a147416
+    m_Address: Assets/Images/stream_ame_out_017.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 93174327831140d593c8f70de215010f
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Ame/G/stream_ame_out/stream_ame_out_g.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: bc68b67120c3a784984f3256cf01ff1c, type: 2}
+    - {fileID: 11400000, guid: b1a7e60d0ab3edb488f4680c380d5ef8, type: 2}

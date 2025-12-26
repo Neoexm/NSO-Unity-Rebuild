@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 9dc3bbf6668b408ebf7b5b30f19574ee
+timeCreated: 1765305572
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 10
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: "PixelMplus10-Bold"
+  fontNames:
+  - PixelMplus10
+  fallbackFontReferences: []
+  customCharacters:
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData:
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 9f7f933fc557f59300a163ea4e14be99.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 9f7f933fc557f59300a163ea4e14be99.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: c3d2830fdff389a498d2bce9313a74d8
+  m_SerializeEntries:
+  - m_GUID: 2e8549026fd94715bf20c2ca60eaad50
+    m_Address: Assets/Images/stream_cho_sleepy_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8cd75a985d5419a916caab80e7f2051
+    m_Address: Assets/Images/stream_cho_sleepy_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55eb7a3d9b6d48d498747477dea9f22d
+    m_Address: Assets/Images/stream_cho_sleepy_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0e8d6e9b31da4642a65cf2ec812f86c4
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Cho/stream_cho_sleepy/stream_cho_sleepy2.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 9c39a9b3a5438ca40a3bf94212fa8944, type: 2}
+    - {fileID: 11400000, guid: fdd1ed36dc84f544880e89781284c9e2, type: 2}

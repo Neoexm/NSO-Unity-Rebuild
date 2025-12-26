@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 0a4d911139aec8f1870d13013cd00a56.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 0a4d911139aec8f1870d13013cd00a56.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 0fe5b7305cd37f54097aa235934e6ba1
+  m_SerializeEntries:
+  - m_GUID: 23311a77c69548228704650de2d26f53
+    m_Address: Assets/Images/stream_cho_game_twilight4_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a0d902e199a0491da4199186dc910510
+    m_Address: Assets/Images/stream_cho_game_twilight4_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5bf6816546c4e70bb7fbcfe05656e2c
+    m_Address: Assets/Images/stream_cho_game_twilight4_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e34f451d1435494bb62319c03d3bee15
+    m_Address: Assets/Images/stream_cho_game_twilight4_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 553807996e7147718cde890da70e8c4e
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Cho/stream_cho_game_twilight4/stream_cho_game_twilight4.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: e15356469dd5f154aaebb8c19585e7df, type: 2}
+    - {fileID: 11400000, guid: e28aa8e31cfb0ee4db582f818f8015cf, type: 2}

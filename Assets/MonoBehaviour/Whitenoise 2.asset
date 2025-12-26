@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: Whitenoise 2
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: e885d532b6c452240801b6389af7a72d, type: 2}
+  - {fileID: 11400000, guid: 474d6fde85e3bbd4cabccb6bfe7cf6cb, type: 2}
+  - {fileID: 11400000, guid: 827349f4f9e20db4fa27c7f93dd24f36, type: 2}
+  - {fileID: 11400000, guid: ff823d9ed34c211408a495ab7756a96b, type: 2}
+  - {fileID: 11400000, guid: b24cd33ffd232994fa7bd7fd5622925f, type: 2}
+  - {fileID: 11400000, guid: a82b0a02b542cba4a8364b51e337797c, type: 2}
+  - {fileID: 11400000, guid: 467daf446fd24284ab9251ad88f5cbe0, type: 2}
+  - {fileID: 11400000, guid: 01b088d863960f5459b22e223068c3c7, type: 2}
+  - {fileID: 11400000, guid: 750bc4e6a56b1554891c51aafd2eb22d, type: 2}
+  - {fileID: 11400000, guid: b627fb5f084894d4eb1e595866105aa7, type: 2}
+  - {fileID: 11400000, guid: a6da927e9ee4f534fac851566209a423, type: 2}
+  - {fileID: 11400000, guid: d1298d47b6faa7248a2128b4183162bb, type: 2}
+  - {fileID: 11400000, guid: 3ae32e81141fb7c48b83eb71b98ac162, type: 2}

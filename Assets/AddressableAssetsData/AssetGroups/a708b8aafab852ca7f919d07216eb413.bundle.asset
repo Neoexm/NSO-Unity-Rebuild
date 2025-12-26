@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: a708b8aafab852ca7f919d07216eb413.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: a708b8aafab852ca7f919d07216eb413.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: c22e6f34d50246649a9b0619a59b48f3
+  m_SerializeEntries:
+  - m_GUID: f633c3900b074c67a22a01496a0b0941
+    m_Address: Assets/Images/stream_ame_handspinner_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc8f0e49b0df478486219d8adbd56946
+    m_Address: Assets/Images/stream_ame_handspinner_007.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 662c4b35ee2e444b9964f881f9c638c9
+    m_Address: Assets/Images/stream_ame_handspinner_008.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f2de422b93445e28642118ee6aca01b
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream/stream_ame_handspinner/stream_ame_handspinner1.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 88aa5e75faec34749b9f2233ce4017dc, type: 2}
+    - {fileID: 11400000, guid: 7aff5cf8e88711b4c878f237bc9bd80e, type: 2}

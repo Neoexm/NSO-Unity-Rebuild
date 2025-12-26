@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: EndOfInternet 2
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 042f32c9b0c4a39408c77b7f79e6a86f, type: 2}
+  - {fileID: 11400000, guid: 7b46af3039870bc438f991eac9e68735, type: 2}
+  - {fileID: 11400000, guid: d1f6ddba3d60ac34ab917d65913417ea, type: 2}
+  - {fileID: 11400000, guid: 393cf507d28e0cb46a7c22a2d9085d07, type: 2}
+  - {fileID: 11400000, guid: c08f33c43a0a9ee479395ff55aeddd12, type: 2}
+  - {fileID: 11400000, guid: 8254c71a61faa6e41a782315196c83e4, type: 2}
+  - {fileID: 11400000, guid: c4cc874d3e1b0d24fbb033a2c3cee4ae, type: 2}
+  - {fileID: 11400000, guid: 769d415e37d3f5f4c8fffd1dcf98caa7, type: 2}
+  - {fileID: 11400000, guid: cd56ac6e3b8abb649bf8ee749692b88b, type: 2}
+  - {fileID: 11400000, guid: e0b7c64951542f64f916eb48c2b30793, type: 2}

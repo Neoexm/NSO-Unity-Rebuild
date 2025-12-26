@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2144759371, guid: d7d39c7af4b6164eacffbba6984d9483, type: 3}
+  m_Name: "SidePanelSun"
+  m_EditorClassIdentifier: 
+  active: 1
+  intensity:
+    m_OverrideState: 1
+    m_Value: 1
+  timeScale:
+    m_OverrideState: 1
+    m_Value: 0.45
+  scale:
+    m_OverrideState: 1
+    m_Value: 2.57
+  offset:
+    m_OverrideState: 1
+    m_Value: {x: 0, y: 0.39}
+  color1:
+    m_OverrideState: 1
+    m_Value: {r: 0.98362, g: 0.7882353, b: 1, a: 1}
+  color2:
+    m_OverrideState: 1
+    m_Value: {r: 0.6179246, g: 0.996097, b: 1, a: 1}

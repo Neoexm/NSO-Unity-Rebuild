@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: BloomLight
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: dea25fc0aa595c84f88e9ad7ae58f882, type: 2}
+  - {fileID: 11400000, guid: e11585710f758bb449c83a4b2721d4de, type: 2}

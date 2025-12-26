@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae13284306017b5d384b5fe127d0a3b2, type: 3}
+  m_Name: NgoEffectRenderer
+  m_EditorClassIdentifier:
+  debugShaders:
+    debugReplacementPS: {fileID: 4800000, guid: cdf747ea147c326448bed3d3d19f9cc5, type: 3}
+    hdrDebugViewPS: {fileID: 4800000, guid: 3f78f2eee79c2f049bc9995d99735bfb, type: 3}
+  m_RendererFeatures:
+  - {fileID: 11400000, guid: 274f39efe89406f4099cdb7057f23145, type: 2}
+  m_RendererFeatureMap: d0cbd99429005f*9
+  m_UseNativeRenderPass: 0
+  postProcessData: {fileID: 11400000, guid: af75ce199abeb574884d74399c180eab, type: 2}
+  xrSystemData: {fileID: 11400000, guid: e9770ee35d8aba5409818d64bd0cf28c, type: 2}
+  shaders:
+    blitPS: {fileID: 4800000, guid: edc7a549dd44f634f8956a1313719c9e, type: 3}
+    copyDepthPS: {fileID: 4800000, guid: 8895466fa77cfce47841d1a8d00f5b0e, type: 3}
+    screenSpaceShadowPS: {fileID: 4800000, guid: fbb4a238e82d7ef478d5d2b3f3c24242, type: 3}
+    samplingPS: {fileID: 4800000, guid: 433f8ebbeebc0de429f403fbf95b98d3, type: 3}
+    stencilDeferredPS: {fileID: 4800000, guid: 6296386e86a5df047a83ebe5a82f94d7, type: 3}
+    fallbackErrorPS: {fileID: 4800000, guid: 9935501191b9ad44da97e09ed6009dca, type: 3}
+    fallbackLoadingPS: {fileID: 4800000, guid: 4f3a70843ca90ce4987029fd6d853d05, type: 3}
+    materialErrorPS: {fileID: 4800000, guid: 7f46efef10eca164ab9f22ef1f7e90ad, type: 3}
+    coreBlitPS: {fileID: 4800000, guid: 01fa737230834be41bd4edcfb020f26e, type: 3}
+    coreBlitColorAndDepthPS: {fileID: 4800000, guid: d6c7344e878b2fc449cb2093c25d81e4, type: 3}
+    blitHDROverlay: {fileID: 4800000, guid: 7bd838f6c61c59b468c5dab39faee7be, type: 3}
+    cameraMotionVector: {fileID: 4800000, guid: 4d2033713a201644f9cba468bfc04204, type: 3}
+    objectMotionVector: {fileID: 4800000, guid: ba4fdaa08f1182348b77046c0ce0adca, type: 3}
+    dataDrivenLensFlare: {fileID: 4800000, guid: 25dc0a08650196045b7c191b3ccbe220, type: 3}
+  m_AssetVersion: 2
+  m_OpaqueLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_TransparentLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_DefaultStencilState:
+    overrideStencilState: 0
+    stencilReference: 0
+    stencilCompareFunction: 8
+    passOperation: 2
+    failOperation: 0
+    zFailOperation: 0
+  m_ShadowTransparentReceive: 1
+  m_RenderingMode: 0
+  m_DepthPrimingMode: 0
+  m_CopyDepthMode: 0
+  m_AccurateGbufferNormals: 0
+  m_IntermediateTextureMode: 1

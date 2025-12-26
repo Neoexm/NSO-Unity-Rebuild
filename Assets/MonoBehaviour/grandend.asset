@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: grandend
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 8fd8fa3f4cf5d5f4091bdb81eef5f465, type: 2}
+  - {fileID: 11400000, guid: 1493d244a007a2943b081f58d44351cd, type: 2}
+  - {fileID: 11400000, guid: 74bae53974139aa4db019903c54e3166, type: 2}
+  - {fileID: 11400000, guid: 9da037aa4d3e3d841a0f4be2c62b7530, type: 2}
+  - {fileID: 11400000, guid: 7f29df30f237ee5469340c4a23339caf, type: 2}
+  - {fileID: 11400000, guid: 2184ac4ba6a39ed4284ab2ee040afca7, type: 2}
+  - {fileID: 11400000, guid: fcf69bbe7eacebf47a32910e45702d64, type: 2}
+  - {fileID: 11400000, guid: 5eed7937f47dc694daefee0d2343eca1, type: 2}
+  - {fileID: 11400000, guid: 02299dddc4f82c54696d94b2e478704f, type: 2}
+  - {fileID: 11400000, guid: eb2c30ac1a87f9b428fe0f0dc1e1a8eb, type: 2}
+  - {fileID: 11400000, guid: 212c75a3369630e49ae151d2e1443a1d, type: 2}
+  - {fileID: 11400000, guid: 70fdba2de8b5dc048a3e50e10e3caf39, type: 2}

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dfe6adf702ffdbe5450e849f3953cf5d, type: 3}
+  m_Name: "BetaNetas"
+  m_EditorClassIdentifier: 
+  NetaList:
+  - NetaGenreJP: 
+    NetaNameJP: "\u30AA\u30BF\u30AF\u306B\u5A9A\u3073\u308B"
+    netaGenre: 0
+    netaName: 0
+    getJouken: 42
+    NetaType: 5
+  - NetaGenreJP: 
+    NetaNameJP: "\u30D5\u30A1\u30F3\u30B5\u30FC\u30D3\u30B9"
+    netaGenre: 0
+    netaName: 0
+    getJouken: 42
+    NetaType: 8
+  - NetaGenreJP: 
+    NetaNameJP: "\u30D8\u30E9\u308A\u306A\u304C\u3089"
+    netaGenre: 0
+    netaName: 0
+    getJouken: 42
+    NetaType: 7
+  - NetaGenreJP: 
+    NetaNameJP: "\u304B\u308F\u3044\u304F"
+    netaGenre: 0
+    netaName: 0
+    getJouken: 42
+    NetaType: 6
+  - NetaGenreJP: 
+    NetaNameJP: "\u660E\u308B\u304F"
+    netaGenre: 0
+    netaName: 0
+    getJouken: 42
+    NetaType: 0
+  - NetaGenreJP: 
+    NetaNameJP: "\u304B\u3063\u3053\u3088\u304F"
+    netaGenre: 0
+    netaName: 0
+    getJouken: 42
+    NetaType: 1
+  - NetaGenreJP: 
+    NetaNameJP: "\u7D20\u3067"
+    netaGenre: 0
+    netaName: 0
+    getJouken: 42
+    NetaType: 2
+  - NetaGenreJP: 
+    NetaNameJP: "\u6BD2\u820C"
+    netaGenre: 0
+    netaName: 0
+    getJouken: 42
+    NetaType: 3
+  - NetaGenreJP: 
+    NetaNameJP: "\u30D8\u30E9\u308A\u306A\u304C\u3089"
+    netaGenre: 0
+    netaName: 0
+    getJouken: 42
+    NetaType: 7

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 4c921da7b36595071b90311daf459c85.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 4c921da7b36595071b90311daf459c85.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 00605805eaac2a44090264bf528d1d19
+  m_SerializeEntries:
+  - m_GUID: 134e42bb2aa94063ae1918c0e85b494f
+    m_Address: Assets/Images/stream_cho_game_superchat_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a8af0a6b3b05441b81559119f770775f
+    m_Address: Assets/Images/stream_cho_game_superchat_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 199e5a19fb1f4eb1a3508b22b97b4eb8
+    m_Address: Assets/Images/stream_cho_game_superchat_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 43b58acd1cc34aecaadc87c02dcf6e48
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream/stream_cho_game_fever/stream_cho_game_fever.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: ad7659555b06ea149a74d95f2488e693, type: 2}
+    - {fileID: 11400000, guid: a0d1e109ac0ca884f953feebff7592a2, type: 2}

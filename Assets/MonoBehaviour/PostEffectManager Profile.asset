@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: PostEffectManager Profile
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: ce0318a1ace3374419ab0edb1c604890, type: 2}
+  - {fileID: 11400000, guid: 6d09fdf9e57e09241b2fcc69e8c43a72, type: 2}
+  - {fileID: 11400000, guid: 97247f21348d678429ac37a94d3c450b, type: 2}
+  - {fileID: 11400000, guid: 9f097e82cd25ac04cb7f8e21ca31e1c1, type: 2}

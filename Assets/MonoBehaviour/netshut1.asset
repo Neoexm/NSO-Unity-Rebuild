@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: netshut1
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: fb581b8438ddd684bbd315a3ccb8947b, type: 2}
+  - {fileID: 11400000, guid: d679d933af64ea24a846d69ca98a25e5, type: 2}
+  - {fileID: 11400000, guid: 8a0cdabba2344944d9e74c1be1fade58, type: 2}
+  - {fileID: 11400000, guid: 1911edffdf9131f4f8194121272ebf37, type: 2}
+  - {fileID: 11400000, guid: 0ffc150475b5d804abe1f762bc76dae5, type: 2}
+  - {fileID: 11400000, guid: 0e0786e33c14c0d40be5513eb11a675b, type: 2}
+  - {fileID: 11400000, guid: 5b9bb9550c3e8164a846c85da879409d, type: 2}

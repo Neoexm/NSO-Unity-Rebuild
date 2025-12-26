@@ -1,0 +1,41 @@
+namespace NGO
+{
+	public enum LiveTitleJpType
+	{
+		HaisinTitle001 = 0,
+		HaisinTitle002 = 1,
+		HaisinTitle003 = 2,
+		HaisinTitle004 = 3,
+		HaisinTitle005 = 4,
+		HaisinTitle006 = 5,
+		HaisinTitle007 = 6,
+		HaisinTitle008 = 7,
+		HaisinTitle009 = 8,
+		HaisinTitle010 = 9,
+		HaisinTitle011 = 10,
+		HaisinTitle012 = 11,
+		HaisinTitle013 = 12,
+		HaisinTitle014 = 13,
+		HaisinTitle015 = 14,
+		HaisinTitle016 = 15,
+		HaisinTitle017 = 16,
+		HaisinTitle018 = 17,
+		HaisinTitle019 = 18,
+		HaisinTitle020 = 19,
+		HaisinTitle021 = 20,
+		HaisinTitle022 = 21,
+		HaisinTitle023 = 22,
+		HaisinTitle024 = 23,
+		HaisinTitle025 = 24,
+		HaisinTitle026 = 25,
+		HaisinTitle027 = 26,
+		HaisinTitle028 = 27,
+		HaisinTitle029 = 28,
+		HaisinTitle030 = 29,
+		HaisinTitle031 = 30,
+		HaisinTitle032 = 31,
+		HaisinTitle033 = 32,
+		HaisinTitle034 = 33,
+		HaisinTitle035 = 34
+	}
+}

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: poem
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: c542b11072447f749b9aff62da8b0121, type: 2}
+  - {fileID: 11400000, guid: 08dcb892d4c84b0478fde8d0b69d073d, type: 2}
+  - {fileID: 11400000, guid: 682a5cac9ed6b0b47ac9fdf759573aa9, type: 2}
+  - {fileID: 11400000, guid: b898217bf7e269140b5ded584b0164e5, type: 2}
+  - {fileID: 11400000, guid: 99683cd493b5cde479962e70206249e9, type: 2}
+  - {fileID: 11400000, guid: bc62e01f04c0adb4a92ef8ecaecdb4e4, type: 2}
+  - {fileID: 11400000, guid: 2eb4e4e7156827542982b3a12c5ea373, type: 2}
+  - {fileID: 11400000, guid: a59ea10b3ed4a6a4796907f06ebacb9f, type: 2}
+  - {fileID: 11400000, guid: 31a5da105500a904d910ebc7203c7bce, type: 2}
+  - {fileID: 11400000, guid: 8f3784ea71b1f8e47b9dee39d2d313f4, type: 2}
+  - {fileID: 11400000, guid: 2eafe864027e38147a4bc9e26fd17de8, type: 2}
+  - {fileID: 11400000, guid: 349fe337b0494b34e9ccab24f6ae3e99, type: 2}
+  - {fileID: 11400000, guid: d5319bdcee488404c90d7395c081d839, type: 2}

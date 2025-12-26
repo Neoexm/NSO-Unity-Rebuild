@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c74550e227ad08f18d95fc02c216588a, type: 3}
+  m_Name: "statuses"
+  m_EditorClassIdentifier: 
+  StatusList:
+  - StatusType: 0
+    StatusIcon: {fileID: 21300132, guid: 829e7058bc024d429eba155848c423d0, type: 3}
+    StatusNameJP: "\u30C6\u30F3\u30B7\u30E7\u30F3"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 2
+    StatusIcon: {fileID: 21300000, guid: bb943417c1ba40b2bd86aadab91027d2, type: 3}
+    StatusNameJP: "\u30D5\u30A9\u30ED\u30EF\u30FC"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 3
+    StatusIcon: {fileID: 21300000, guid: 7d2a65080f7a439fa67fb3173dec4a04, type: 3}
+    StatusNameJP: "\u30B9\u30C8\u30EC\u30B9"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 4
+    StatusIcon: {fileID: 21300000, guid: 042a0c7b8af94ce597dc14628dc3996b, type: 3}
+    StatusNameJP: "\u597D\u611F\u5EA6"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 5
+    StatusIcon: {fileID: 21300000, guid: 64c4e6e4c3af40659dcb22a9fc5abf32, type: 3}
+    StatusNameJP: "\u3084\u307F\u5EA6"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 8
+    StatusIcon: {fileID: 21300152, guid: 829e7058bc024d429eba155848c423d0, type: 3}
+    StatusNameJP: "\u8A71\u984C\u6027"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 17
+    StatusIcon: {fileID: 21300152, guid: 829e7058bc024d429eba155848c423d0, type: 3}
+    StatusNameJP: "\u30D1\u30B9\u30EF\u30FC\u30C9\u5165\u529B\u56DE\u6570"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 9
+    StatusIcon: {fileID: 21300152, guid: 829e7058bc024d429eba155848c423d0, type: 3}
+    StatusNameJP: "\u7D2F\u8A08\u304A\u304F\u3059\u308A"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 10
+    StatusIcon: {fileID: 21300152, guid: 829e7058bc024d429eba155848c423d0, type: 3}
+    StatusNameJP: "\u7D2F\u8A08\u3048\u3063\u3061"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 1
+    StatusIcon: {fileID: 21300152, guid: 829e7058bc024d429eba155848c423d0, type: 3}
+    StatusNameJP: "\u914D\u4FE1\u30AB\u30A6\u30F3\u30BF\u30FC"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 17
+    StatusIcon: {fileID: 21300152, guid: 829e7058bc024d429eba155848c423d0, type: 3}
+    StatusNameJP: "\u7D2F\u8A08\u914D\u4FE1\u30AB\u30A6\u30F3\u30BF\u30FC"
+    StatusNameCN: 
+    StatusNameEN: 
+  - StatusType: 20
+    StatusIcon: {fileID: 21300000, guid: 1664aba51eec48be9666a24e09915e00, type: 3}
+    StatusNameJP: "test netalevel"
+    StatusNameCN: "test netalevel"
+    StatusNameEN: "test netalevel"

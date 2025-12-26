@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 1a28fb121e3fb6a4aed6a8ae7218eabc.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 1a28fb121e3fb6a4aed6a8ae7218eabc.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 8c8d686303c8e324e982ad1883e50f84
+  m_SerializeEntries:
+  - m_GUID: c961bf2c6f6846e68ef89f47189b37fe
+    m_Address: Assets/Resources/_NGO/FunArts/Pi/@bike_inaba.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 25493f483311abd4da03556e0e57cd83, type: 2}
+    - {fileID: 11400000, guid: fe79d64303e41b849b2183ff32a920b8, type: 2}

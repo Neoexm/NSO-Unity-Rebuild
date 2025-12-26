@@ -1,0 +1,470 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 458bf9af8c9d49ec5863e551bc912436, type: 3}
+  m_Name: "AlphaNetas"
+  m_EditorClassIdentifier: 
+  NetaList:
+  - NetaGenreJP: "\u3056\u3064\u3060\u3093Level\uFF11"
+    NetaNameJP: "\u5076\u50CF\u306B\u30A4\u30F3\u30BF\u30FC\u30CD\u30C3\u30C8\u3092\u3086\u3060\u306D\u3066"
+    netaGenre: 0
+    netaName: 14
+    getJouken: 37
+    NetaType: 0
+    level: 1
+  - NetaGenreJP: "\u3056\u3064\u3060\u3093Level\uFF12"
+    NetaNameJP: "\u308F\u305F\u3057\u306E \u2020\u9ED2\u6B74\u53F2\u2020"
+    netaGenre: 1
+    netaName: 25
+    getJouken: 38
+    NetaType: 0
+    level: 2
+  - NetaGenreJP: "\u3056\u3064\u3060\u3093Level\uFF13"
+    NetaNameJP: "\u591C\u306F\u30CD\u30C3\u30C8\u3067 \u904B\u52D5\u4F1A"
+    netaGenre: 2
+    netaName: 35
+    getJouken: 14
+    NetaType: 0
+    level: 3
+  - NetaGenreJP: "\u3056\u3064\u3060\u3093Level\uFF14"
+    NetaNameJP: "\u627F\u8A8D\u6B32\u6C42\u5973\u5B50"
+    netaGenre: 3
+    netaName: 47
+    getJouken: 37
+    NetaType: 0
+    level: 4
+  - NetaGenreJP: "\u3056\u3064\u3060\u3093Level\uFF15"
+    NetaNameJP: "\u30A4\u30DE\u30B8\u30CA\u30EA\u30FC\u30FB \u30C9\u30EA\u30FC\u30DE\u30FC"
+    netaGenre: 4
+    netaName: 60
+    getJouken: 37
+    NetaType: 0
+    level: 5
+  - NetaGenreJP: "\u30B2\u30FC\u30E0\u3058\u3063\u304D\u3087\u3046Level\uFF11"
+    NetaNameJP: "\u61D0\u304B\u3057\u306E\u30A2\u30EC\u3067\u3042\u305D\u3093\u3058\u3083\u304A\uFF01"
+    netaGenre: 5
+    netaName: 282
+    getJouken: 34
+    NetaType: 1
+    level: 1
+  - NetaGenreJP: "\u30B2\u30FC\u30E0\u3058\u3063\u304D\u3087\u3046Level2"
+    NetaNameJP: "\u30EC\u30C8\u30ED\u30B2\u30FC\u30E0\u8CB7\u3044\u306B\u884C\u3063\u305F\u304B\u3089\u5B9F\u6CC1\u3059\u308B\u3088"
+    netaGenre: 6
+    netaName: 293
+    getJouken: 6
+    NetaType: 1
+    level: 2
+  - NetaGenreJP: "\u30B2\u30FC\u30E0\u3058\u3063\u304D\u3087\u3046Level3"
+    NetaNameJP: "\u4EBA\u3092\u6483\u3064\u3088\uFF01"
+    netaGenre: 7
+    netaName: 304
+    getJouken: 37
+    NetaType: 1
+    level: 3
+  - NetaGenreJP: "\u30B2\u30FC\u30E0\u3058\u3063\u304D\u3087\u3046Level4"
+    NetaNameJP: "\u30D7\u30EC\u30DF\u30A2\u306E\u30DB\u30E9\u30FC\u30B2\u30FC\u30E0\u3067\u3042\u305D\u3076\u3088\uFF01"
+    netaGenre: 8
+    netaName: 316
+    getJouken: 4
+    NetaType: 1
+    level: 4
+  - NetaGenreJP: "\u30B2\u30FC\u30E0\u3058\u3063\u304D\u3087\u3046Level5"
+    NetaNameJP: "\u904A\u3076\u3068\u767A\u72C2\uFF01\uFF1F\u96FB\u6CE2\u30B2\u30FC\u3067\u904A\u3093\u3067\u307F\u308B\u3088"
+    netaGenre: 9
+    netaName: 332
+    getJouken: 34
+    NetaType: 1
+    level: 5
+  - NetaGenreJP: "\u30AA\u30BF\u30AF\u30C8\u30FC\u30AFLevel1"
+    NetaNameJP: "\u3081\u3056\u305B\u795E\u30A2\u30A4\u30C9\u30EB \u5973\u5150\u30A2\u30CB\u30E1\u306E\u8A71"
+    netaGenre: 10
+    netaName: 554
+    getJouken: 36
+    NetaType: 2
+    level: 1
+  - NetaGenreJP: "\u30AA\u30BF\u30AF\u30C8\u30FC\u30AFLevel2"
+    NetaNameJP: "\u8D85\u3066\u3093\u3061\u3083\u3093 \u30D5\u30A1\u30A4\u30CA\u30EB\u30A6\u30A9\u30FC\u30BA"
+    netaGenre: 11
+    netaName: 567
+    getJouken: 40
+    NetaType: 2
+    level: 2
+  - NetaGenreJP: "\u30AA\u30BF\u30AF\u30C8\u30FC\u30AFLevel3"
+    NetaNameJP: "\u300C\u7537\u300D\u306E\u6620\u753B\u306E\u4E16\u754C"
+    netaGenre: 12
+    netaName: 582
+    getJouken: 1
+    NetaType: 2
+    level: 3
+  - NetaGenreJP: "\u30AA\u30BF\u30AF\u30C8\u30FC\u30AFLevel4"
+    NetaNameJP: "\u300C\u30AD\u30DE\u308B\u300D\u6620\u753B"
+    netaGenre: 13
+    netaName: 595
+    getJouken: 30
+    NetaType: 2
+    level: 4
+  - NetaGenreJP: "\u30AA\u30BF\u30AF\u30C8\u30FC\u30AFLevel5"
+    NetaNameJP: "\u597D\u304D\u306A\u30A2\u30CB\u30E1\u76E3\u7763\u306E\u304A\u8A71"
+    netaGenre: 14
+    netaName: 609
+    getJouken: 36
+    NetaType: 2
+    level: 5
+  - NetaGenreJP: "\u3044\u3093\u307C\u3046\u308D\u3093Level1"
+    NetaNameJP: "\u30AA\u30BF\u30AF\u306B\u306A\u308B\u306E\u306F\u4ED5\u7D44\u307E\u308C\u305F\u3053\u3068\u3060\u3063\u305F\uFF01\uFF1F"
+    netaGenre: 20
+    netaName: 348
+    getJouken: 37
+    NetaType: 3
+    level: 1
+  - NetaGenreJP: "\u3044\u3093\u307C\u3046\u308D\u3093Level2"
+    NetaNameJP: "30\u5E74\u5F8C\u306B\u4E16\u754C\u306F\u7D71\u4E00\uFF01\uFF1F"
+    netaGenre: 21
+    netaName: 361
+    getJouken: 34
+    NetaType: 3
+    level: 2
+  - NetaGenreJP: "\u3044\u3093\u307C\u3046\u308D\u3093Level3"
+    NetaNameJP: "\u30DE\u30A4\u30AF\u30ED\u30C1\u30C3\u30D7\u306B\u3054\u7528\u5FC3"
+    netaGenre: 22
+    netaName: 374
+    getJouken: 36
+    NetaType: 3
+    level: 3
+  - NetaGenreJP: "\u3044\u3093\u307C\u3046\u308D\u3093Level4"
+    NetaNameJP: "\u771F\u7406\u306B\u89E6\u308C\u305F\u3088"
+    netaGenre: 23
+    netaName: 386
+    getJouken: 31
+    NetaType: 3
+    level: 4
+  - NetaGenreJP: "\u3044\u3093\u307C\u3046\u308D\u3093Level5"
+    NetaNameJP: "\u771F\u5B9F"
+    netaGenre: 24
+    netaName: 401
+    getJouken: 31
+    NetaType: 3
+    level: 5
+  - NetaGenreJP: "\u30CD\u30C3\u30C8\u30ED\u30A2Level1"
+    NetaNameJP: "\u914D\u4FE1\u4E2D\u306B\u4EBA\u5F71\u304C\u2026\u2026"
+    netaGenre: 25
+    netaName: 415
+    getJouken: 38
+    NetaType: 4
+    level: 1
+  - NetaGenreJP: "\u30CD\u30C3\u30C8\u30ED\u30A2Level2"
+    NetaNameJP: "\u672A\u6765\u304B\u3089\u306E\u66F8\u304D\u8FBC\u307F"
+    netaGenre: 26
+    netaName: 423
+    getJouken: 38
+    NetaType: 4
+    level: 2
+  - NetaGenreJP: "\u30CD\u30C3\u30C8\u30ED\u30A2Level\uFF13"
+    NetaNameJP: "\u77E5\u3089\u306A\u3044\u99C5\u306B\u964D\u308A\u305F\u8A71"
+    netaGenre: 27
+    netaName: 435
+    getJouken: 19
+    NetaType: 4
+    level: 3
+  - NetaGenreJP: "\u30CD\u30C3\u30C8\u30ED\u30A2Level\uFF14"
+    NetaNameJP: "\u6050\u6016\u3092\u4E57\u308A\u8D8A\u3048\u308B\u65B9\u6CD5"
+    netaGenre: 28
+    netaName: 450
+    getJouken: 37
+    NetaType: 4
+    level: 4
+  - NetaGenreJP: "\u30CD\u30C3\u30C8\u30ED\u30A2Level\uFF15"
+    NetaNameJP: "\u300C\u8D85\u3066\u3093\u3061\u3083\u3093\u300D"
+    netaGenre: 29
+    netaName: 463
+    getJouken: 38
+    NetaType: 4
+    level: 5
+  - NetaGenreJP: "ASMRLevel1"
+    NetaNameJP: "\u8D85\u3066\u3093\u3061\u3083\u3093\u3068 \u3044\u3063\u3057\u3087\u306B \u5BDD\u3088\u2661"
+    netaGenre: 30
+    netaName: 75
+    getJouken: 3
+    NetaType: 5
+    level: 1
+  - NetaGenreJP: "ASMRLevel\uFF12"
+    NetaNameJP: "\u8133\u5473\u564C \u304F\u3061\u3085\u304F\u3061\u3085 \u3042\u3063\u3042\u3063\u3042\u2661"
+    netaGenre: 31
+    netaName: 86
+    getJouken: 22
+    NetaType: 5
+    level: 2
+  - NetaGenreJP: "ASMRLevel\uFF13"
+    NetaNameJP: "\u30BB\u30EA\u30D5\u3092\u30EA\u30AF\u30A8\u30B9\u30C8\u3057\u3066 \u306D\u2661"
+    netaGenre: 32
+    netaName: 94
+    getJouken: 23
+    NetaType: 5
+    level: 3
+  - NetaGenreJP: "ASMRLevel\uFF14"
+    NetaNameJP: "\uFF08\u3042\u308B\u610F\u5473\uFF09 \u5929\u56FD\u3078\u306E \u30AB\u30A6\u30F3\u30C8\u30C0\u30A6\u30F3"
+    netaGenre: 33
+    netaName: 103
+    getJouken: 36
+    NetaType: 5
+    level: 4
+  - NetaGenreJP: "ASMRLevel\uFF15"
+    NetaNameJP: "\"NTR\""
+    netaGenre: 34
+    netaName: 117
+    getJouken: 39
+    NetaType: 5
+    level: 5
+  - NetaGenreJP: "\u3048\u3063\u3061\u306A\u306F\u3044\u3057\u3093Level1"
+    NetaNameJP: "\u30AA\u30BF\u30AF\u3061\u3083\u3093\u3092\u7518\u3084\u304B\u3059\u3088\u2661"
+    netaGenre: 35
+    netaName: 192
+    getJouken: 22
+    NetaType: 6
+    level: 1
+  - NetaGenreJP: "\u3048\u3063\u3061\u306A\u306F\u3044\u3057\u3093Level\uFF12"
+    NetaNameJP: "\u30C8\u30A5\u30CA\u30A4\u30C8"
+    netaGenre: 36
+    netaName: 202
+    getJouken: 23
+    NetaType: 6
+    level: 2
+  - NetaGenreJP: "\u3048\u3063\u3061\u306A\u306F\u3044\u3057\u3093Level\uFF13"
+    NetaNameJP: "\u3068\u3063\u3066\u3082\u9577\u304F\u3066\u592A\u3044\u30A2\u30A4\u30B9\u3092\u98DF\u3079\u308B\u3088\u2661"
+    netaGenre: 37
+    netaName: 214
+    getJouken: 36
+    NetaType: 6
+    level: 3
+  - NetaGenreJP: "\u3048\u3063\u3061\u306A\u306F\u3044\u3057\u3093Level\uFF14"
+    NetaNameJP: "\u3067\u3063\u304B\u3044\u30DC\u30FC\u30EB\u306B\u4E57\u3063\u3066\u5065\u5EB7\u306B\u306A\u308B\u3088\u2661"
+    netaGenre: 38
+    netaName: 224
+    getJouken: 7
+    NetaType: 6
+    level: 4
+  - NetaGenreJP: "\u3048\u3063\u3061\u306A\u306F\u3044\u3057\u3093Level5"
+    NetaNameJP: "\u305D\u3046\u3044\u3046\u52D5\u753B\u306B\u51FA\u6F14\u3059\u308B\u3088"
+    netaGenre: 39
+    netaName: 929
+    getJouken: 23
+    NetaType: 6
+    level: 5
+  - NetaGenreJP: "\u30A8\u30F3\u30B8\u30A7\u30EB\u304B\u3044\u305B\u3064Level1"
+    NetaNameJP: "\u30AA\u30BF\u30AF\u3068\u306F"
+    netaGenre: 40
+    netaName: 127
+    getJouken: 36
+    NetaType: 7
+    level: 1
+  - NetaGenreJP: "\u30A8\u30F3\u30B8\u30A7\u30EB\u304B\u3044\u305B\u3064Level\uFF12"
+    NetaNameJP: "\u30B7\u30E5\u30EC\u30C7\u30A3\u30F3\u30AC\u30FC\u306E\u7F8E\u5C11\u5973"
+    netaGenre: 41
+    netaName: 139
+    getJouken: 22
+    NetaType: 7
+    level: 2
+  - NetaGenreJP: "\u30A8\u30F3\u30B8\u30A7\u30EB\u304B\u3044\u305B\u3064Level\uFF13"
+    NetaNameJP: "\u4E16\u754C5\u5206\u524D\u4EEE\u8AAC\u3068\u306F"
+    netaGenre: 42
+    netaName: 152
+    getJouken: 34
+    NetaType: 7
+    level: 3
+  - NetaGenreJP: "\u30A8\u30F3\u30B8\u30A7\u30EB\u304B\u3044\u305B\u3064Level\uFF14"
+    NetaNameJP: "\u4EBA\u306F\u306A\u305C\u6B7B\u306C\u306E\u304B"
+    netaGenre: 43
+    netaName: 167
+    getJouken: 37
+    NetaType: 7
+    level: 4
+  - NetaGenreJP: "\u30A8\u30F3\u30B8\u30A7\u30EB\u304B\u3044\u305B\u3064Level\uFF15"
+    NetaNameJP: "\u795E\u306E\u5B58\u5728\u8A3C\u660E"
+    netaGenre: 44
+    netaName: 179
+    getJouken: 31
+    NetaType: 7
+    level: 5
+  - NetaGenreJP: "\u3084\u3063\u3066\u307F\u305FLevel\uFF11"
+    NetaNameJP: "\u30B4\u30B9\u30ED\u30EA\u304D\u3066\u307F\u305F\uFF01"
+    netaGenre: 45
+    netaName: 479
+    getJouken: 5
+    NetaType: 8
+    level: 1
+  - NetaGenreJP: "\u3084\u3063\u3066\u307F\u305FLevel\uFF12"
+    NetaNameJP: "\u30A2\u30F3\u30C1\u3068\u6226\u3063\u3066\u307F\u305F"
+    netaGenre: 46
+    netaName: 490
+    getJouken: 40
+    NetaType: 8
+    level: 2
+  - NetaGenreJP: "\u3084\u3063\u3066\u307F\u305FLevel\uFF13"
+    NetaNameJP: "\u5589\u304C\u67AF\u308C\u308B\u307E\u3067\u3046\u305F\u3063\u3066\u307F\u305F\uFF01"
+    netaGenre: 47
+    netaName: 504
+    getJouken: 36
+    NetaType: 8
+    level: 3
+  - NetaGenreJP: "\u3084\u3063\u3066\u307F\u305FLevel\uFF14"
+    NetaNameJP: "\u51FA\u4F1A\u3044\u7CFB\u3084\u3063\u3066\u307F\u305F"
+    netaGenre: 48
+    netaName: 517
+    getJouken: 39
+    NetaType: 8
+    level: 4
+  - NetaGenreJP: "\u3084\u3063\u3066\u307F\u305FLevel\uFF15"
+    NetaNameJP: "\u6700\u9AD8\u306E\u30D5\u30A1\u30F3\u306B\u4F1A\u3063\u3066\u307F\u305F\uFF01"
+    netaGenre: 49
+    netaName: 533
+    getJouken: 22
+    NetaType: 8
+    level: 5
+  - NetaGenreJP: "\u3084\u307F\u306F\u3044\u3057\u3093Level\uFF11"
+    NetaNameJP: "\u305D\u3046\u3060\u306D\u8E81\u3060\u306D\uFF01"
+    netaGenre: 50
+    netaName: 234
+    getJouken: 25
+    NetaType: 9
+    level: 1
+  - NetaGenreJP: "\u3084\u307F\u306F\u3044\u3057\u3093Level\uFF12"
+    NetaNameJP: "\u8D85\u3066\u3093\u3061\u3083\u3093\u306E\u304D\u3082\u3061"
+    netaGenre: 51
+    netaName: 245
+    getJouken: 40
+    NetaType: 9
+    level: 2
+  - NetaGenreJP: "\u3084\u307F\u306F\u3044\u3057\u3093Level\uFF13"
+    NetaNameJP: "\u5927\u4E8B\u306A\u304A\u8A71"
+    netaGenre: 52
+    netaName: 256
+    getJouken: 22
+    NetaType: 9
+    level: 3
+  - NetaGenreJP: "\u3084\u307F\u306F\u3044\u3057\u3093Level\uFF14"
+    NetaNameJP: "\u3042\u304C\u3063\u305F\u308A\u3055\u304C\u3063\u305F\u308A"
+    netaGenre: 53
+    netaName: 267
+    getJouken: 29
+    NetaType: 9
+    level: 4
+  - NetaGenreJP: "\u3084\u307F\u306F\u3044\u3057\u3093Level\uFF15"
+    NetaNameJP: "\u308F\u305F\u3057\u306F100%\u4F1D\u8AAC"
+    netaGenre: 54
+    netaName: 281
+    getJouken: 30
+    NetaType: 9
+    level: 5
+  - NetaGenreJP: "\u2605\u30A4\u30F3\u30BF\u30FC\u30CD\u30C3\u30C8\u30A8\u30F3\u30B8\u30A7\u30EB\uFF11"
+    NetaNameJP: "\u30D5\u30A9\u30ED\u30EF\u30FC\uFF11\u4E07\u4EBA\u8A18\u5FF5\uFF01"
+    netaGenre: 55
+    netaName: 644
+    getJouken: 44
+    NetaType: 11
+    level: 1
+  - NetaGenreJP: "\u2605\u30A4\u30F3\u30BF\u30FC\u30CD\u30C3\u30C8\u30A8\u30F3\u30B8\u30A7\u30EB\uFF12"
+    NetaNameJP: "\u30D5\u30A9\u30ED\u30EF\u30FC10\u4E07\u4EBA\u8A18\u5FF5\uFF01"
+    netaGenre: 56
+    netaName: 658
+    getJouken: 44
+    NetaType: 11
+    level: 2
+  - NetaGenreJP: "\u2605\u30A4\u30F3\u30BF\u30FC\u30CD\u30C3\u30C8\u30A8\u30F3\u30B8\u30A7\u30EB\uFF13"
+    NetaNameJP: "\u30D5\u30A9\u30ED\u30EF\u30FC25\u4E07\u4EBA\u8A18\u5FF5\uFF01"
+    netaGenre: 57
+    netaName: 675
+    getJouken: 44
+    NetaType: 11
+    level: 3
+  - NetaGenreJP: "\u2605\u30A4\u30F3\u30BF\u30FC\u30CD\u30C3\u30C8\u30A8\u30F3\u30B8\u30A7\u30EB\uFF14"
+    NetaNameJP: "\u30D5\u30A9\u30ED\u30EF\u30FC50\u4E07\u4EBA\u8A18\u5FF5\uFF01"
+    netaGenre: 58
+    netaName: 693
+    getJouken: 44
+    NetaType: 11
+    level: 4
+  - NetaGenreJP: "\u2605\u30A4\u30F3\u30BF\u30FC\u30CD\u30C3\u30C8\u30A8\u30F3\u30B8\u30A7\u30EB\uFF15"
+    NetaNameJP: "\u30A4\u30F3\u30BF\u30FC\u30CD\u30C3\u30C8\u30FB\u30A8\u30F3\u30B8\u30A7\u30EB"
+    netaGenre: 59
+    netaName: 709
+    getJouken: 44
+    NetaType: 11
+    level: 5
+  - NetaGenreJP: "\u30A6\u30E9\u30FB\u30A4\u30F3\u30BF\u30FC\u30CD\u30C3\u30C8\u30A8\u30F3\u30B8\u30A7\u30EB"
+    NetaNameJP: "\u30A4\u30F3\u30BF\u30FC\u30CD\u30C3\u30C8\u30FB\u30A8\u30F3\u30B8\u30A7\u30EB"
+    netaGenre: 60
+    netaName: 952
+    getJouken: 44
+    NetaType: 11
+    level: 6
+  - NetaGenreJP: "\u306F\u3058\u3081\u3066\u306E\u306F\u3044\u3057\u3093"
+    NetaNameJP: "\u306F\u3058\u3081\u307E\u3057\u3066"
+    netaGenre: 0
+    netaName: 0
+    getJouken: 42
+    NetaType: 11
+    level: 0
+  - NetaGenreJP: "PR\u6848\u4EF6Level1"
+    NetaNameJP: "\u3010PR\u3011\u65B0\u767A\u58F2\u306E\u30B8\u30E5\u30FC\u30B9\u3092 \u98F2\u3093\u3058\u3083\u3046\u3088\uFF01"
+    netaGenre: 15
+    netaName: 727
+    getJouken: 42
+    NetaType: 10
+    level: 1
+  - NetaGenreJP: "PR\u6848\u4EF6Level2"
+    NetaNameJP: "\u3010PR\u3011\u5316\u7CA7\u914D\u4FE1\u3092\u3059\u308B\u3088\uFF01"
+    netaGenre: 16
+    netaName: 741
+    getJouken: 36
+    NetaType: 10
+    level: 2
+  - NetaGenreJP: "PR\u6848\u4EF6Level3"
+    NetaNameJP: "\u3010PR\u3011\u8D85\u3066\u3093\u3061\u3083\u3093 \u53C2\u6226\uFF01\uFF1F"
+    netaGenre: 17
+    netaName: 754
+    getJouken: 34
+    NetaType: 10
+    level: 3
+  - NetaGenreJP: "PR\u6848\u4EF6Level4"
+    NetaNameJP: "\u3010PR\u3011\u8D85\u3066\u3093\u3061\u3083\u3093\u304C\u30D5\u30A3\u30AE\u30E3\u30FC\u306B\u306A\u308A\u307E\u3059"
+    netaGenre: 18
+    netaName: 766
+    getJouken: 22
+    NetaType: 10
+    level: 4
+  - NetaGenreJP: "PR\u6848\u4EF6Level5"
+    NetaNameJP: "\u3010PR\u3011\u6700\u5F37\u306E\u30D3\u30B8\u30CD\u30B9\u3092 \u7D39\u4ECB\u3057\u307E\u3059\uFF01"
+    netaGenre: 19
+    netaName: 780
+    getJouken: 40
+    NetaType: 10
+    level: 5
+  - NetaGenreJP: "\u30C0\u30FC\u30AF\u30CD\u30B9"
+    NetaNameJP: "\u5927\u4E8B\u306A\u8A71\u3092\u3057\u307E\u3059"
+    netaGenre: 125
+    netaName: 622
+    getJouken: 32
+    NetaType: 12
+    level: 1
+  - NetaGenreJP: "\u30C0\u30FC\u30AF\u30CD\u30B9"
+    NetaNameJP: "\u3042"
+    netaGenre: 125
+    netaName: 632
+    getJouken: 32
+    NetaType: 12
+    level: 2
+  - NetaGenreJP: 
+    NetaNameJP: 
+    netaGenre: 129
+    netaName: 9999
+    getJouken: 31
+    NetaType: 3
+    level: 6

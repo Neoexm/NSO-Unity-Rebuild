@@ -1,0 +1,41 @@
+namespace NGO
+{
+	public enum StatusTextType
+	{
+		Status_Stress = 0,
+		Status_Follower = 1,
+		Status_Affection = 2,
+		Status_Affection00 = 3,
+		Status_Affection20 = 4,
+		Status_Affection40 = 5,
+		Status_Affection60 = 6,
+		Status_Affection80 = 7,
+		Status_Affection_PPP = 8,
+		Status_Affection_PP = 9,
+		Status_Affection_P = 10,
+		Status_Affection_nodiff = 11,
+		Status_Affection_M = 12,
+		Status_Affection_MM = 13,
+		Status_Affection_MMM = 14,
+		Status_Mental = 15,
+		Status_Mental00 = 16,
+		Status_Mental20 = 17,
+		Status_Mental40 = 18,
+		Status_Mental60 = 19,
+		Status_Mental80 = 20,
+		Status_Mental_PPP = 21,
+		Status_Mental_PP = 22,
+		Status_Mental_P = 23,
+		Status_Mental_nodiff = 24,
+		Status_Mental_M = 25,
+		Status_Mental_MM = 26,
+		Status_Mental_MMM = 27,
+		Status_Attention = 28,
+		Status_Stress00 = 29,
+		Status_Stress20 = 30,
+		Status_Stress40 = 31,
+		Status_Stress60 = 32,
+		Status_Stress80 = 33,
+		None = 999
+	}
+}

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3d1c4e9dfce1aa3c06aec5b23307ad4, type: 3}
+  m_Name: NgoEffect
+  m_EditorClassIdentifier:
+  m_Active: 1
+  postEffectPassSetting:
+    edgeDetectShader: {fileID: 4800000, guid: 3da2ffca3bf29184abf737b56e118000, type: 3}
+    inverseShader: {fileID: 4800000, guid: dd8cb74cb53b4004b8764a075a82e6a1, type: 3}
+    photopsiaShader: {fileID: 4800000, guid: 71609da304d5bc1409fb4ed93d8bc574, type: 3}
+    rainbowShader: {fileID: 4800000, guid: 9ecd7cdb3ab874c43a1e960cb8335fc1, type: 3}
+    sinPatternShader: {fileID: 4800000, guid: eceab8a70fdb60d45b331571a0e88fa9, type: 3}
+    rgbBlockNoiseShader: {fileID: 4800000, guid: 4942be3ce8bd87d45badc9a20967730f, type: 3}
+    horizontalBlockNoiseShader: {fileID: 4800000, guid: 82d4606386a1b9643889257c1645b233, type: 3}
+    horizontalNoiseShader: {fileID: 4800000, guid: 69ea266d56d959f45985fd753ac87113, type: 3}
+    rgbBlockShiftShader: {fileID: 4800000, guid: 4942be3ce8bd87d45badc9a20967730f, type: 3}
+    crtBlurShader: {fileID: 4800000, guid: 093d410e58b2f9d4db087041b5362961, type: 3}
+    horizontalWarpShader: {fileID: 4800000, guid: d1a06285af910354f8e21966a7c296c6, type: 3}
+    warpShader: {fileID: 4800000, guid: f258d7b0d6708084782b5442625d2348, type: 3}
+    colorBoostShader: {fileID: 4800000, guid: 7771059dcaff1e04d9de72b4bbfc17f7, type: 3}
+    dizzinessShader: {fileID: 4800000, guid: 9f01f2c9e2fbbea429145edcb5ad8c9c, type: 3}
+    patternDodgeShader: {fileID: 4800000, guid: fcc167876f650154ca01f3289e2ba86c, type: 3}
+    boxesShader: {fileID: 4800000, guid: 0aa70cfc895fbd14db98107ccea17418, type: 3}
+    fullSpectrumHorizontalShiftShader: {fileID: 7200000, guid: 2d6f31c59abe8e943a45250460e5f6ad, type: 2}
+    horizontalPixelSortShader: {fileID: 7200000, guid: 6d89a3c8aba831441a87e00609d1cd08, type: 2}
+    bleedingShader: {fileID: 7200000, guid: ebb96976abc23cf40b3ebf605f190ae1, type: 2}
+    gaussBlurShader: {fileID: 7200000, guid: 3c40aad84304cc2479f11037d58d9b83, type: 2}
+  meshPassSetting:
+    happyParticleShader: {fileID: 4800000, guid: 5296563d4717e8844aea7293b3e70885, type: 3}
+    happyParticleKernel: {fileID: 7200000, guid: 1a71b79c037c44d4486edb1410f093a2, type: 2}
+  sidePanelPassSetting:
+    sidePanelMaskShader: {fileID: 4800000, guid: add402a89c2b0c64fb68ef3e4da4f399, type: 3}
+    sunShader: {fileID: 4800000, guid: dea33566cde89e04686eeedcffa1f249, type: 3}
+    gridTerrainShader: {fileID: 4800000, guid: 1fe1d7dfaaa5dcc4c8bbe0cbb477b356, type: 3}
+    finalBlitShader: {fileID: 4800000, guid: c4d240212915c7e49892dc9aeabf4257, type: 3}
+    streamShader: {fileID: 4800000, guid: 12dedc46fae89304cb10a9bb18aeefea, type: 3}
+    statureShader: {fileID: 4800000, guid: 3f6170bdef1a38342bad94838032388f, type: 3}
+    backgroundShader: {fileID: 4800000, guid: b98c7827735e33b4e9fb6fe1fe8e75ef, type: 3}
+    heartShader: {fileID: 4800000, guid: bcc6c1ead7231a342a887accfbb1ee77, type: 3}
+    waveShader: {fileID: 4800000, guid: 9ff5b233f66c92f499fa01d5fc0fb905, type: 3}

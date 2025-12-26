@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 01841dea9a2738f0b8594b4dbaa383db.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 01841dea9a2738f0b8594b4dbaa383db.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 944041bf34e91b94fa5dd68c519922c8
+  m_SerializeEntries:
+  - m_GUID: 0942c013ebb9475bb924c7d9ab8cd3e9
+    m_Address: Assets/Resources/_NGO/FunArts/Pi/@nkymaaaa__.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 2a15064371bfaa244935fb018340ffe5, type: 2}
+    - {fileID: 11400000, guid: fca00b42fa375f843acdb717c137d203, type: 2}

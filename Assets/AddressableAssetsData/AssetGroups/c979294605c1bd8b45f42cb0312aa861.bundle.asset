@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: c979294605c1bd8b45f42cb0312aa861.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: c979294605c1bd8b45f42cb0312aa861.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 96981ef02dca4fa4389e3f217751c8cd
+  m_SerializeEntries:
+  - m_GUID: d53730a5cc9c420998afa42336fd19c5
+    m_Address: Assets/Images/stream_ame_voice_training_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 97c86db94e6747f295c9a7982b6b4643
+    m_Address: Assets/Images/stream_ame_voice_training_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afff84d406804095abc3ff670b79ff0a
+    m_Address: Assets/Images/stream_ame_voice_training_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ca99d047f23467e92840baedaf22455
+    m_Address: Assets/Images/stream_ame_voice_training_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b230fc0dc40544dcb368c39e93b848fa
+    m_Address: Assets/Images/stream_ame_voice_training_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c31a37a655d4e88be8cd7c0e74bde99
+    m_Address: Assets/Images/stream_ame_voice_training_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 90fafad11f3441a6999d439e29f19c0f
+    m_Address: Assets/Images/stream_ame_voice_training_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0530979944c4b4993e6669d2a01352b
+    m_Address: Assets/Images/stream_ame_voice_training_008.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 301836fc49554f32a555cc289bca9f68
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream/stream_ame_voice_training/stream_ame_voice_training.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5218485b924cc384db425702e1b2f7c8, type: 2}
+    - {fileID: 11400000, guid: 77fd38d1495316346a64042b78e308e4, type: 2}

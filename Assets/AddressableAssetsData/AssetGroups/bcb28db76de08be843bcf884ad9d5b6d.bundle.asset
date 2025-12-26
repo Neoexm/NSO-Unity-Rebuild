@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: bcb28db76de08be843bcf884ad9d5b6d.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: bcb28db76de08be843bcf884ad9d5b6d.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 43a6ab3d7f644734e9f453325188a59e
+  m_SerializeEntries:
+  - m_GUID: 15a49ef4f5d14824ac5c6b061fbc07ee
+    m_Address: Assets/Images/stream_cho_peace_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0557b67ff2204e25ad516eebf278c59b
+    m_Address: Assets/Images/stream_cho_peace_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1569c955b65542dfbc10791619ffd7e9
+    m_Address: Assets/Images/stream_cho_peace_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58f5d2da653c4aeab3732c4856b74dc2
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Cho/stream_cho_peace/stream_cho_peace.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 4f19e1b1c2a744a429c1942b5678b47e, type: 2}
+    - {fileID: 11400000, guid: 53b7f27995d51e142bd07ae11575eb8f, type: 2}

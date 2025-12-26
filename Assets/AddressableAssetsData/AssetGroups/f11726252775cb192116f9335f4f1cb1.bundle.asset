@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: f11726252775cb192116f9335f4f1cb1.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: f11726252775cb192116f9335f4f1cb1.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: ec1c9059f25b45945b980387a7c6ea5a
+  m_SerializeEntries:
+  - m_GUID: acdf266433b54bb2b7e62cf9b226bfb8
+    m_Address: Assets/Images/stream_ame_vomiting_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2c29dd80116498189d4ae3056e6d4bf
+    m_Address: Assets/Images/stream_ame_vomiting_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 857ae534664d4b7394b373ed27526594
+    m_Address: Assets/Images/stream_ame_vomiting_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a93cd73153ed4b6f8f579c4992c00ab1
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Ame/stream_ame_vomiting/stream_ame_vomiting1.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 0f0d34bffe7817c4baa0b540443ea0a6, type: 2}
+    - {fileID: 11400000, guid: 9656551a0303c294695dd309bfe12d04, type: 2}

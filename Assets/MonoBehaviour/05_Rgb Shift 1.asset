@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: 05_Rgb Shift 1
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 69fab4d0795326746bfd8954a1552143, type: 2}
+  - {fileID: 11400000, guid: ca0e87942e165fe48bdbde262db94693, type: 2}
+  - {fileID: 11400000, guid: e9735a4cf8ae932498356140d6917795, type: 2}
+  - {fileID: 11400000, guid: 870848d11b49c9e4ab42dfb705cdddc8, type: 2}
+  - {fileID: 11400000, guid: 925482506885b05409b236040427a718, type: 2}
+  - {fileID: 11400000, guid: 379f3dccfa9c14a43a70744c8495df40, type: 2}
+  - {fileID: 11400000, guid: 0bc135933dff65f40b562ca7a0e91a21, type: 2}
+  - {fileID: 11400000, guid: 403b9e8fbdef2c646b48ed18d450ecee, type: 2}
+  - {fileID: 11400000, guid: 0a4ab1283d671af42ad1e0fd179a7df4, type: 2}
+  - {fileID: 11400000, guid: 507577652f241af4eb195b7477c7dbe9, type: 2}
+  - {fileID: 11400000, guid: e4d7dcb6a3c6bee44b8975bf4071d981, type: 2}

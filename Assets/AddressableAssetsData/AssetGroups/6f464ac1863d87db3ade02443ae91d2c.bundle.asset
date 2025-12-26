@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 6f464ac1863d87db3ade02443ae91d2c.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 6f464ac1863d87db3ade02443ae91d2c.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: e6d17da51723f2345b81b171537fa0d2
+  m_SerializeEntries:
+  - m_GUID: bb5867a7c4134f2ba5159b5261b8cc3c
+    m_Address: Assets/Images/stream_cho_kakkoyoku_superchat_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6cdda49938f741d383e5196abc70e827
+    m_Address: Assets/Images/stream_cho_kakkoyoku_superchat_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78d4ea8927854353a732001d81118986
+    m_Address: Assets/Images/stream_cho_kakkoyoku_superchat_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c5a516f4be84567980a9dd9d04c5fbc
+    m_Address: Assets/Images/stream_cho_kakkoyoku_superchat_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a390664b13748828ec7625e72471d19
+    m_Address: Assets/Images/stream_cho_kakkoyoku_superchat_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38635c472c494f68a608a2b7ae6136bf
+    m_Address: Assets/Images/stream_cho_kakkoyoku_superchat_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3d06ce0b9b04e37a493815938cabf40
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream/stream_cho_kakkoyoku_superchat/stream_cho_kakkoyoku_superchat.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: ff09cc18253657744b0b47861f7a7489, type: 2}
+    - {fileID: 11400000, guid: e7bddd55d1d334f49bc92fde7d8d55fd, type: 2}

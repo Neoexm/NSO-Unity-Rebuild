@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: e3d326c996fa9f6ac725f7f3bd806080.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: e3d326c996fa9f6ac725f7f3bd806080.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: c325dad90093e654abc44c8d68750f58
+  m_SerializeEntries:
+  - m_GUID: 99044b043bcf4cb59f831777359c5a41
+    m_Address: Assets/Resources/_NGO/FunArts/Pi/@gUpAAAA.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a13645188f9b42d4c81d9792c206b925, type: 2}
+    - {fileID: 11400000, guid: 5a44a1148b57ee84a9aac5edfc4492d9, type: 2}

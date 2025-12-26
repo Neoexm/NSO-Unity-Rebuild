@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: 02_Overdose Volume
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 6492777563880ad418bdd149acad8072, type: 2}
+  - {fileID: 11400000, guid: d20456fa23da5354e90f41c194b54390, type: 2}
+  - {fileID: 11400000, guid: cd9eb32005265a5459aae25e2e0659f6, type: 2}
+  - {fileID: 11400000, guid: 738599649134aba4f990c1fe44f1cd8d, type: 2}
+  - {fileID: 11400000, guid: c84a89b982e23674c8f98d9e37a2ab48, type: 2}
+  - {fileID: 11400000, guid: 96fb7fb4ce576664cb75f8121ec877a2, type: 2}
+  - {fileID: 11400000, guid: 573c3520c52a2864bad0151b1174085a, type: 2}

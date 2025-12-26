@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: 946134f18529346f17b7678eb6d02745.bundle
+  m_EditorClassIdentifier: 
+  m_GroupName: 946134f18529346f17b7678eb6d02745.bundle
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 8849bd81476f2a5439c6fe7cb5d6880a
+  m_SerializeEntries:
+  - m_GUID: 54ae4f904c2549e3811ffe709eed26b8
+    m_Address: Assets/Images/stream_cho_craziness_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04a84b80cea3497fbd098cb791576e15
+    m_Address: Assets/Images/stream_cho_craziness_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5086faea21014e72a6ba30c9d6672971
+    m_Address: Assets/Images/stream_cho_craziness_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfcaa91804f848168f9dad5d07b3cac8
+    m_Address: Assets/Resources/_NGO/Nen_ai/Image/Stream_V2/Cho/stream_cho_craziness/stream_cho_craziness1.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 585d76d894430e445a6d9b5bb6218fde, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 4bf7385288fea9a49b984f3e4060e07c, type: 2}
+    - {fileID: 11400000, guid: 6f3b0fb5cdcead6499c9dab1340b7148, type: 2}
