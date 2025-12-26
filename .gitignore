@@ -79,11 +79,3 @@ Thumbs.db
 # Rider
 .idea/
 *.iml
-
-# Large video files (use Git LFS or host externally)
-*.mp4
-*.mov
-*.avi
-*.m4v
-*.mkv
-*.webm
