@@ -184,6 +184,10 @@ namespace ngov3
 			case JineUserType.ame:
 				if (AmeJine == null)
 				{
+					AmeJine = Resources.Load<JineCell2D>("Prefabs/App_Jine_Ame_2D");
+				}
+				if (AmeJine == null)
+				{
 					Debug.LogError("AmeJine prefab is null");
 					return;
 				}
@@ -193,6 +197,10 @@ namespace ngov3
 				break;
 			case JineUserType.pi:
 			{
+				if (PiJine == null)
+				{
+					PiJine = Resources.Load<JineCell2D>("Prefabs/App_Jine_Pi_2D");
+				}
 				if (PiJine == null)
 				{
 					Debug.LogError("PiJine prefab is null");
@@ -207,6 +215,10 @@ namespace ngov3
 			case JineUserType.separator:
 				if (Separator == null)
 				{
+					Separator = Resources.Load<JineCell2D>("Prefabs/App_Jine_Separator_2D");
+				}
+				if (Separator == null)
+				{
 					Debug.LogError("Separator prefab is null");
 					return;
 				}
@@ -217,6 +229,10 @@ namespace ngov3
 			case JineUserType.timeSeparator:
 				if (TimeSeparator == null)
 				{
+					TimeSeparator = Resources.Load<JineCell2D>("Prefabs/App_Jine_DaypartSeparator_2D");
+				}
+				if (TimeSeparator == null)
+				{
 					Debug.LogError("TimeSeparator prefab is null");
 					return;
 				}
@@ -225,6 +241,10 @@ namespace ngov3
 				isAmeHead = true;
 				break;
 			case JineUserType.eventSeparator:
+				if (TimeSeparator == null)
+				{
+					TimeSeparator = Resources.Load<JineCell2D>("Prefabs/App_Jine_DaypartSeparator_2D");
+				}
 				if (TimeSeparator == null)
 				{
 					Debug.LogError("TimeSeparator prefab is null");

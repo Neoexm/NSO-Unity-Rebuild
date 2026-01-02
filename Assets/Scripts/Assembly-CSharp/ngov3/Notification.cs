@@ -41,7 +41,9 @@ namespace ngov3
 
 		private Sprite GetAppIcon(AppType app)
 		{
-			return LoadAppData.ReadAppContent(app).appIcon;
+			var content = LoadAppData.ReadAppContent(app);
+			if (content == null) return null;
+			return content.appIcon;
 		}
 	}
 }

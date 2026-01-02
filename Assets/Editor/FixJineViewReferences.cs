@@ -5,9 +5,39 @@ using ngov3;
 
 public class FixJineViewReferences
 {
+    [MenuItem("Tools/Fix Jine References")]
     public static void Execute()
     {
-        string goPath = "Window2DParenStrage/WindowBase2D_JINE/Nakami/App_JINE_2D";
+        // Try multiple possible names for the parent object
+        string[] parentNames = { "Window2DParenStrage", "Window2DParentStrage", "Window2DParentStorage" };
+        GameObject parentGo = null;
+        foreach (string name in parentNames)
+        {
+            parentGo = GameObject.Find(name);
+            if (parentGo != null) break;
+        }
+
+        if (parentGo == null)
+        {
+            Debug.LogError($"Parent GameObject not found (tried: {string.Join(", ", parentNames)})");
+            return;
+        }
+
+        // Fix Window2DStorage list
+        Window2DStorage storage = parentGo.GetComponent<Window2DStorage>();
+        if (storage != null)
+        {
+            var windows = parentGo.GetComponentsInChildren<Window2D>(true);
+            var field = typeof(Window2DStorage).GetField("_preparedWindowInstances", BindingFlags.Instance | BindingFlags.NonPublic);
+            if (field != null)
+            {
+                field.SetValue(storage, new System.Collections.Generic.List<Window2D>(windows));
+                EditorUtility.SetDirty(storage);
+                Debug.Log($"Updated Window2DStorage with {windows.Length} windows.");
+            }
+        }
+
+        string goPath = parentGo.name + "/WindowBase2D_JINE/Nakami/App_JINE_2D";
         GameObject go = GameObject.Find(goPath);
         if (go == null)
         {
@@ -36,7 +66,7 @@ public class FixJineViewReferences
         if (timeSeparator == null) Debug.LogError("Failed to load TimeSeparator prefab");
 
         // Find _jineWaku
-        string wakuPath = "Window2DParenStrage/WindowBase2D_JINE/Nakami/App_JINE_2D/Nakami2D/2DScroll View/Viewport/Content";
+        string wakuPath = parentGo.name + "/WindowBase2D_JINE/Nakami/App_JINE_2D/Nakami2D/2DScroll View/Viewport/Content";
         GameObject wakuGo = GameObject.Find(wakuPath);
         RectTransform jineWaku = wakuGo != null ? wakuGo.GetComponent<RectTransform>() : null;
 
@@ -55,6 +85,36 @@ public class FixJineViewReferences
 
         EditorUtility.SetDirty(component);
         Debug.Log("JineView2D references updated successfully.");
+
+        // Fix WindowManager
+        WindowManager windowManager = Object.FindObjectOfType<WindowManager>();
+        if (windowManager != null)
+        {
+            Window2D windowBasePrefab = AssetDatabase.LoadAssetAtPath<Window2D>("Assets/Prefab/WindowBase2D.prefab");
+            if (windowBasePrefab != null)
+            {
+                var wmType = typeof(WindowManager);
+                var wmField = wmType.GetField("_windowBase2D", BindingFlags.Instance | BindingFlags.NonPublic);
+                if (wmField != null)
+                {
+                    wmField.SetValue(windowManager, windowBasePrefab);
+                    EditorUtility.SetDirty(windowManager);
+                    Debug.Log("WindowManager _windowBase2D assigned.");
+                }
+                else
+                {
+                    Debug.LogError("Field _windowBase2D not found on WindowManager.");
+                }
+            }
+            else
+            {
+                Debug.LogError("Failed to load WindowBase2D prefab.");
+            }
+        }
+        else
+        {
+            Debug.LogWarning("WindowManager not found in scene.");
+        }
     }
 
     private static void SetField(System.Type type, object instance, string fieldName, object value, BindingFlags flags)

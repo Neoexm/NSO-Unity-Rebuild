@@ -30,7 +30,8 @@ MonoBehaviour:
   m_defaultTextMeshProUITextContainerSize: {x: 200, y: 50}
   m_autoSizeTextContainer: 0
   m_IsTextObjectScaleStatic: 0
-  m_fallbackFontAssets: []
+  m_fallbackFontAssets:
+  - {fileID: 11400000, guid: 0570bb34da8c8e94bb48553b8e01d649, type: 2}
   m_matchMaterialPreset: 1
   m_defaultSpriteAsset: {fileID: 11400000, guid: a3951eaa65cb4a06a5758b2b578306d0, type: 2}
   m_defaultSpriteAssetPath: "Sprite Assets\x2f"

@@ -55,7 +55,6 @@ namespace ngov3
 
 		private Transform _transform;
 
-		[SerializeField]
 		private SortingGroup _sortingGroup;
 
 		[SerializeField]
@@ -88,47 +87,77 @@ namespace ngov3
 
 		public GameObject UnityGameObject => base.gameObject;
 
-		public int OrderInLayer => _sortingGroup.sortingOrder;
+		public int OrderInLayer
+		{
+			get
+			{
+				if (_sortingGroup == null)
+				{
+					_sortingGroup = GetComponent<SortingGroup>();
+				}
+				return (_sortingGroup != null) ? _sortingGroup.sortingOrder : 0;
+			}
+		}
 
 		protected override void Awake()
 		{
 			base.Awake();
+			if (_wakuRend == null)
+			{
+				_wakuRend = GetComponent<SpriteRenderer>();
+			}
+			if (_sortingGroup == null)
+			{
+				_sortingGroup = GetComponent<SortingGroup>();
+			}
 			_transform = base.transform;
-			_close.onClick.AddListener(delegate
+			if (_close != null)
 			{
-				SingletonMonoBehaviour<WindowManager>.Instance.Close(this);
-			});
-			_minimize.onClick.AddListener(delegate
+				_close.onClick.AddListener(delegate
+				{
+					SingletonMonoBehaviour<WindowManager>.Instance.Close(this);
+				});
+			}
+			if (_minimize != null)
 			{
-				SingletonMonoBehaviour<WindowManager>.Instance.Minimize(this);
-			});
-			_maximize.onClick.AddListener(delegate
+				_minimize.onClick.AddListener(delegate
+				{
+					SingletonMonoBehaviour<WindowManager>.Instance.Minimize(this);
+				});
+			}
+			if (_maximize != null)
 			{
-				Maximize();
-			});
+				_maximize.onClick.AddListener(delegate
+				{
+					Maximize();
+				});
+			}
 			Vector3 prevCursorPos = default(Vector3);
-			windowCover2D.DraggableHandle.OnEndDragAsObservable2D.Subscribe(delegate
+			if (windowCover2D != null && windowCover2D.DraggableHandle != null)
 			{
-				prevCursorPos = default(Vector3);
-			}).AddTo(base.gameObject);
-			(from _ in windowCover2D.DraggableHandle.OnBeginDragAsObservable2D.SelectMany(windowCover2D.DraggableHandle.OnDragAsObservable2D).TakeUntil(windowCover2D.DraggableHandle.OnEndDragAsObservable2D).TakeWhile((PointerEventData e) => windowCover2D)
-				select SingletonMonoBehaviour<CursorManager>.Instance.CursorPosition).RepeatUntilDestroy(this).Subscribe(delegate(Vector3 pointer)
-			{
-				if (app2D == null)
+				windowCover2D.DraggableHandle.OnEndDragAsObservable2D.Subscribe(delegate
 				{
-					app2D = nakamiApp.GetComponent<IApp2D>();
-				}
-				if (prevCursorPos != default(Vector3) && app2D != null)
+					prevCursorPos = default(Vector3);
+				}).AddTo(base.gameObject);
+				(from _ in windowCover2D.DraggableHandle.OnBeginDragAsObservable2D.SelectMany(windowCover2D.DraggableHandle.OnDragAsObservable2D).TakeUntil(windowCover2D.DraggableHandle.OnEndDragAsObservable2D).TakeWhile((PointerEventData e) => windowCover2D)
+					select SingletonMonoBehaviour<CursorManager>.Instance.CursorPosition).RepeatUntilDestroy(this).Subscribe(delegate(Vector3 pointer)
 				{
-					Vector3 vector = pointer - prevCursorPos;
-					_ = vector * scrollSpeed;
-					Vector2 anchoredPosition = app2D.ScrollRect.content.anchoredPosition;
-					app2D.ScrollRect.content.anchoredPosition = new Vector2(anchoredPosition.x, anchoredPosition.y + vector.y);
-				}
-				prevCursorPos = pointer;
-			}).AddTo(base.gameObject);
+					if (app2D == null && nakamiApp != null)
+					{
+						app2D = nakamiApp.GetComponent<IApp2D>();
+					}
+					if (prevCursorPos != default(Vector3) && app2D != null && app2D.ScrollRect != null)
+					{
+						Vector3 vector = pointer - prevCursorPos;
+						_ = vector * scrollSpeed;
+						Vector2 anchoredPosition = app2D.ScrollRect.content.anchoredPosition;
+						app2D.ScrollRect.content.anchoredPosition = new Vector2(anchoredPosition.x, anchoredPosition.y + vector.y);
+					}
+					prevCursorPos = pointer;
+				}).AddTo(base.gameObject);
+			}
 		}
-
+		
 		public void Born()
 		{
 			_runningSequence = GetComponent<RectTransform>().born();
@@ -213,9 +242,22 @@ namespace ngov3
 			{
 				app2D.RewiredScrollReceiver.SetActive(active: true);
 			}
-			_wakuRend.sprite = _active;
-			SingletonMonoBehaviour<WindowManager>.Instance.SetForeground(this);
-			windowCover2D.gameObject.SetActive(value: true);
+			if (_wakuRend == null)
+			{
+				_wakuRend = GetComponent<SpriteRenderer>();
+			}
+			if (_wakuRend != null)
+			{
+				_wakuRend.sprite = _active;
+			}
+			if (SingletonMonoBehaviour<WindowManager>.Instance != null)
+			{
+				SingletonMonoBehaviour<WindowManager>.Instance.SetForeground(this);
+			}
+			if (windowCover2D != null)
+			{
+				windowCover2D.gameObject.SetActive(value: true);
+			}
 		}
 
 		public void SetApp(AppTypeToData a)
@@ -274,13 +316,23 @@ namespace ngov3
 			{
 				app2D.RewiredScrollReceiver.SetActive(active: false);
 			}
-			_wakuRend.sprite = _inActive;
+			if (_wakuRend == null)
+			{
+				_wakuRend = GetComponent<SpriteRenderer>();
+			}
+			if (_wakuRend != null)
+			{
+				_wakuRend.sprite = _inActive;
+			}
 		}
 
 		public void SetName(string name)
 		{
 			Wname = name;
-			title.text = Wname;
+			if (title != null && title.font != null)
+			{
+				title.text = Wname;
+			}
 		}
 
 		public void setRandomPosition()
@@ -305,44 +357,46 @@ namespace ngov3
 
 		public void UnMovable()
 		{
-			_MovableGrabber.enabled = false;
-			_leftBottomPoint.enabled = false;
-			_rightBottomPoint.enabled = false;
-			_rightTopPoint.enabled = false;
-			_leftTopPoint.enabled = false;
-			_BottomEdge.enabled = false;
-			_RightEdge.enabled = false;
-			_LeftEdge.enabled = false;
-			_TopEdge.enabled = false;
-			_leftBottomPoint.GetComponent<MouseCursor>().enabled = false;
-			_rightBottomPoint.GetComponent<MouseCursor>().enabled = false;
-			_rightTopPoint.GetComponent<MouseCursor>().enabled = false;
-			_leftTopPoint.GetComponent<MouseCursor>().enabled = false;
-			_BottomEdge.GetComponent<MouseCursor>().enabled = false;
-			_RightEdge.GetComponent<MouseCursor>().enabled = false;
-			_LeftEdge.GetComponent<MouseCursor>().enabled = false;
-			_TopEdge.GetComponent<MouseCursor>().enabled = false;
+			if (_MovableGrabber != null) _MovableGrabber.enabled = false;
+			if (_leftBottomPoint != null) _leftBottomPoint.enabled = false;
+			if (_rightBottomPoint != null) _rightBottomPoint.enabled = false;
+			if (_rightTopPoint != null) _rightTopPoint.enabled = false;
+			if (_leftTopPoint != null) _leftTopPoint.enabled = false;
+			if (_BottomEdge != null) _BottomEdge.enabled = false;
+			if (_RightEdge != null) _RightEdge.enabled = false;
+			if (_LeftEdge != null) _LeftEdge.enabled = false;
+			if (_TopEdge != null) _TopEdge.enabled = false;
+			
+			if (_leftBottomPoint != null) { var mc = _leftBottomPoint.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = false; }
+			if (_rightBottomPoint != null) { var mc = _rightBottomPoint.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = false; }
+			if (_rightTopPoint != null) { var mc = _rightTopPoint.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = false; }
+			if (_leftTopPoint != null) { var mc = _leftTopPoint.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = false; }
+			if (_BottomEdge != null) { var mc = _BottomEdge.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = false; }
+			if (_RightEdge != null) { var mc = _RightEdge.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = false; }
+			if (_LeftEdge != null) { var mc = _LeftEdge.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = false; }
+			if (_TopEdge != null) { var mc = _TopEdge.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = false; }
 		}
 
 		public void Movable()
 		{
-			_MovableGrabber.enabled = true;
-			_leftBottomPoint.enabled = true;
-			_rightBottomPoint.enabled = true;
-			_rightTopPoint.enabled = true;
-			_leftTopPoint.enabled = true;
-			_BottomEdge.enabled = true;
-			_RightEdge.enabled = true;
-			_LeftEdge.enabled = true;
-			_TopEdge.enabled = true;
-			_leftBottomPoint.GetComponent<MouseCursor>().enabled = true;
-			_rightBottomPoint.GetComponent<MouseCursor>().enabled = true;
-			_rightTopPoint.GetComponent<MouseCursor>().enabled = true;
-			_leftTopPoint.GetComponent<MouseCursor>().enabled = true;
-			_BottomEdge.GetComponent<MouseCursor>().enabled = true;
-			_RightEdge.GetComponent<MouseCursor>().enabled = true;
-			_LeftEdge.GetComponent<MouseCursor>().enabled = true;
-			_TopEdge.GetComponent<MouseCursor>().enabled = true;
+			if (_MovableGrabber != null) _MovableGrabber.enabled = true;
+			if (_leftBottomPoint != null) _leftBottomPoint.enabled = true;
+			if (_rightBottomPoint != null) _rightBottomPoint.enabled = true;
+			if (_rightTopPoint != null) _rightTopPoint.enabled = true;
+			if (_leftTopPoint != null) _leftTopPoint.enabled = true;
+			if (_BottomEdge != null) _BottomEdge.enabled = true;
+			if (_RightEdge != null) _RightEdge.enabled = true;
+			if (_LeftEdge != null) _LeftEdge.enabled = true;
+			if (_TopEdge != null) _TopEdge.enabled = true;
+			
+			if (_leftBottomPoint != null) { var mc = _leftBottomPoint.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = true; }
+			if (_rightBottomPoint != null) { var mc = _rightBottomPoint.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = true; }
+			if (_rightTopPoint != null) { var mc = _rightTopPoint.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = true; }
+			if (_leftTopPoint != null) { var mc = _leftTopPoint.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = true; }
+			if (_BottomEdge != null) { var mc = _BottomEdge.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = true; }
+			if (_RightEdge != null) { var mc = _RightEdge.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = true; }
+			if (_LeftEdge != null) { var mc = _LeftEdge.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = true; }
+			if (_TopEdge != null) { var mc = _TopEdge.GetComponent<MouseCursor>(); if (mc != null) mc.enabled = true; }
 		}
 
 		public void OnLanguageUpdated()
@@ -358,7 +412,14 @@ namespace ngov3
 
 		public void SetOrderInLayer(int order)
 		{
-			_sortingGroup.sortingOrder = order;
+			if (_sortingGroup == null)
+			{
+				_sortingGroup = GetComponent<SortingGroup>();
+			}
+			if (_sortingGroup != null)
+			{
+				_sortingGroup.sortingOrder = order;
+			}
 			Vector3 position = GameObjectTransform.position;
 			position.z = 100 - order;
 			GameObjectTransform.position = position;
@@ -366,7 +427,10 @@ namespace ngov3
 
 		public void SetStratchAble(bool active)
 		{
-			edges.SetActive(active);
+			if (edges != null)
+			{
+				edges.SetActive(active);
+			}
 		}
 	}
 }

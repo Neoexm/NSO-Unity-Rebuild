@@ -61,7 +61,7 @@
 	},
 	"TRAUMA" : {
 		"__type" : "NGO.JineType,Assembly-CSharp",
-		"value" : 112
+		"value" : 9999
 	},
 	"ISHEARTRAUMA" : {
 		"__type" : "System.Boolean",
@@ -390,7 +390,7 @@
 	},
 	"LOOPCOUNT" : {
 		"__type" : "System.Int32",
-		"value" : 1000
+		"value" : 1
 	},
 	"DAYACTIONHISTORY" : {
 		"__type" : "System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],mscorlib",

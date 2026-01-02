@@ -10,6 +10,10 @@ namespace ngov3
 	{
 		public static IObservable<Unit> OnClickAsObservable(this Button2D button)
 		{
+			if (button == null)
+			{
+				return Observable.Empty<Unit>();
+			}
 			return button.onClick.AsObservable();
 		}
 

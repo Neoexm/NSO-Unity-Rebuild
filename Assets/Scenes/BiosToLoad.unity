@@ -285,7 +285,6 @@ GameObject:
   m_Component:
   - component: {fileID: 607}
   - component: {fileID: 1704}
-  - component: {fileID: 1777}
   m_Layer: 0
   m_Name: Rewired Input Manager
   m_TagString: Untagged
@@ -578,6 +577,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1113}
+  - component: {fileID: 2006489243}
   m_Layer: 0
   m_Name: Tooltip2DParent
   m_TagString: Untagged
@@ -33352,8 +33352,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Option A
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 0570bb34da8c8e94bb48553b8e01d649, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 8468c8150c14abf4894855e678612403, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 594836fb4de0d6043ad9e6dbdef39c49, type: 2}
+  m_sharedMaterial: {fileID: -757836910401103633, guid: 594836fb4de0d6043ad9e6dbdef39c49, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -34957,8 +34957,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Data0
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 0570bb34da8c8e94bb48553b8e01d649, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 8468c8150c14abf4894855e678612403, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 594836fb4de0d6043ad9e6dbdef39c49, type: 2}
+  m_sharedMaterial: {fileID: -757836910401103633, guid: 594836fb4de0d6043ad9e6dbdef39c49, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -35046,8 +35046,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: '?'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 71150f8fe4b0e9042b4b6e6385fd771b, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 64949b2fa77f98a45bd46af74508d3c6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 594836fb4de0d6043ad9e6dbdef39c49, type: 2}
+  m_sharedMaterial: {fileID: -757836910401103633, guid: 594836fb4de0d6043ad9e6dbdef39c49, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -35402,8 +35402,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Data2
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 0570bb34da8c8e94bb48553b8e01d649, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 8468c8150c14abf4894855e678612403, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 594836fb4de0d6043ad9e6dbdef39c49, type: 2}
+  m_sharedMaterial: {fileID: -757836910401103633, guid: 594836fb4de0d6043ad9e6dbdef39c49, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -37212,7 +37212,7 @@ MonoBehaviour:
   _windowBase: {fileID: 114746643142301620, guid: 38bcb28b31793f34089f412b35461e9f, type: 2}
   _windowBase_noInteractive: {fileID: 0}
   _windowBase_Compact: {fileID: 0}
-  _windowBase2D: {fileID: 114338587446311230, guid: 63b30917cf320274b86492d4c41bc547, type: 2}
+  _windowBase2D: {fileID: 3970641280062508538, guid: 26ec7e8073b64320b3803bc5bb052b16, type: 3}
   _mediaPlayer: {fileID: 0}
   _die: {fileID: 0}
   _Love: {fileID: 0}
@@ -37715,18 +37715,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &1777
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 16}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa2a8ff64442e09788d6d658bab2df43, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1778
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38534,14 +38522,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 1, b: 0, a: 1}
-  m_RaycastTarget: 1
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 5de590db083024d4287bbf42d330dc83, type: 2}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -39211,7 +39199,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 21300000, guid: a613f348c9842c549adec998316e036f, type: 2}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -57651,6 +57639,22 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &2006489243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 32}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3685e48673e84da7b890ee7a1e3d103, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _sprite2DParent: {fileID: 1113}
+  _tooltip2DPrefab: {fileID: 1791930521729574155, guid: 4e39f451e769497b8c8f61947a7e8a5b, type: 3}
+  _pienTorialTooltip2DPrefab: {fileID: 1791930521729574128, guid: 5f7eae7e59704b5699d4d183680857f6, type: 3}
+  _statusTooltip2DPrefab: {fileID: 1791930521729574621, guid: 11c47d6fa5304267ad56cde1c057c05e, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

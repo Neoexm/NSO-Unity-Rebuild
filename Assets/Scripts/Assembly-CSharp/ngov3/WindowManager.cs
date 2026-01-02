@@ -148,11 +148,13 @@ namespace ngov3
 			IWindow window2;
 			if (!appTypeToData.is2DWindow)
 			{
+				if (_windowBase == null) { Debug.LogError("WindowManager: _windowBase is null!"); return null; }
 				IWindow window = UnityEngine.Object.Instantiate(_windowBase, parent);
 				window2 = window;
 			}
 			else
 			{
+				if (_windowBase2D == null) { Debug.LogError("WindowManager: _windowBase2D is null!"); return null; }
 				IWindow window = UnityEngine.Object.Instantiate(_windowBase2D, parent);
 				window2 = window;
 			}
@@ -176,6 +178,7 @@ namespace ngov3
 					Touched(window);
 					return window;
 				}
+				if (_mediaPlayer == null) { Debug.LogError("WindowManager: _mediaPlayer is null!"); return null; }
 				Window window2 = UnityEngine.Object.Instantiate(_mediaPlayer, _windowparent);
 				window2.windowState = WindowState.opened;
 				_windowList.Add(window2);
@@ -211,51 +214,67 @@ namespace ngov3
 				IWindow window6;
 				if (!appdata.is2DWindow)
 				{
+					if (_windowBase == null) { Debug.LogError("WindowManager: _windowBase is null!"); return null; }
 					IWindow window5 = UnityEngine.Object.Instantiate(_windowBase, _windowparent);
 					window6 = window5;
 				}
 				else
 				{
+					if (_windowBase2D == null) { Debug.LogError("WindowManager: _windowBase2D is null!"); return null; }
 					IWindow window5 = UnityEngine.Object.Instantiate(_windowBase2D, _windowparent2D);
 					window6 = window5;
 				}
 				window4 = window6;
 			}
-			if (appType == AppType.ManualHaishin && window4 != null)
+			if (window4 != null)
 			{
-				if (window4._minimize != null) window4._minimize.gameObject.SetActive(value: false);
-				if (window4._maximize != null) window4._maximize.gameObject.SetActive(value: false);
-				window4.SetStratchAble(active: false);
-				window4.UnMovable();
-				if (window4._close != null)
+				if (appType == AppType.ManualHaishin)
 				{
-					window4._close.onClick.AddListener(delegate
+					if (window4._minimize != null) window4._minimize.gameObject.SetActive(value: false);
+					if (window4._maximize != null) window4._maximize.gameObject.SetActive(value: false);
+					window4.SetStratchAble(active: false);
+					window4.UnMovable();
+					if (window4._close != null)
 					{
-						AudioManager.Instance?.PlayBgmById("BGM_OP_PV");
-					});
+						window4._close.onClick.AddListener(delegate
+						{
+							AudioManager.Instance?.PlayBgmById("BGM_OP_PV");
+						});
+					}
+					if (window4.UnityGameObject != null)
+					{
+						var rect = window4.UnityGameObject.GetComponent<RectTransform>();
+						if (rect != null) rect.maximizeLiveGen();
+					}
 				}
-				if (window4.UnityGameObject != null)
+				window4.SetApp(appdata);
+			}
+			if (window4 != null)
+			{
+				window4.windowState = WindowState.opened;
+				_windowList.Add(window4);
+				TaskButton taskButton2 = null;
+				if (_taskButtonBase != null && _taskbarparent != null)
 				{
-					var rect = window4.UnityGameObject.GetComponent<RectTransform>();
-					if (rect != null) rect.maximizeLiveGen();
+					taskButton2 = UnityEngine.Object.Instantiate(_taskButtonBase, _taskbarparent.transform);
+					taskButton2.setWindow(window4);
+					_taskBarList.Add(taskButton2);
 				}
-			}
-			window4.SetApp(appdata);
-			window4.windowState = WindowState.opened;
-			_windowList.Add(window4);
-			TaskButton taskButton2 = UnityEngine.Object.Instantiate(_taskButtonBase, _taskbarparent.transform);
-			taskButton2.setWindow(window4);
-			_taskBarList.Add(taskButton2);
-			if (playSe)
-			{
-				AudioManager.Instance.PlaySeByType(SoundType.SE_kari);
-			}
-			ActivateFirst();
-			if (appType == AppType.Webcam)
-			{
-				window4._close.gameObject.AddComponent<Event_WebCamAngry>();
-				window4._minimize.gameObject.AddComponent<Event_WebCamAngry>();
-				taskButton2.gameObject.AddComponent<Event_WebCamAngry>();
+				
+				if (playSe)
+				{
+					AudioManager.Instance.PlaySeByType(SoundType.SE_kari);
+				}
+				ActivateFirst();
+				if (appType == AppType.Webcam)
+				{
+					window4._close.gameObject.AddComponent<Event_WebCamAngry>();
+					window4._minimize.gameObject.AddComponent<Event_WebCamAngry>();
+					if (taskButton2 != null)
+					{
+						taskButton2.gameObject.AddComponent<Event_WebCamAngry>();
+					}
+				}
 			}
 			return window4;
 		}

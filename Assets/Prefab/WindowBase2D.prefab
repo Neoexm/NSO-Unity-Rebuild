@@ -203,9 +203,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 148820997284141706}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -403,9 +403,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 6996290083552130128}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -692,9 +692,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 4513764487507315028}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -901,9 +901,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 4909867764369109293}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -1150,9 +1150,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 1318070715115172188}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -1359,9 +1359,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 1399282842189142233}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -1560,9 +1560,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 8852836181065501794}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -1769,9 +1769,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 6506142413428842717}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -2184,9 +2184,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 5733148225250821802}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -2393,9 +2393,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 3469683545208173060}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -2602,9 +2602,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 4061076710082921736}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -2942,9 +2942,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 1257159888602705719}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -3143,9 +3143,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 7559560797090760372}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
@@ -3394,13 +3394,13 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 1791930523373741000}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}
-  edges: {fileID: 0}
+  edges: {fileID: 1791930519833748375}
 --- !u!1 &1791930519833748387
 GameObject:
   m_ObjectHideFlags: 0
@@ -3525,9 +3525,9 @@ MonoBehaviour:
   maximize: {fileID: 0}
   _closable: 1
   nakami_parent: {fileID: 0}
-  _active: {fileID: 0}
-  _inActive: {fileID: 0}
-  _wakuRend: {fileID: 0}
+  _active: {fileID: 21300000, guid: 758bc52f037c89546b17b63572dcfd3d, type: 2}
+  _inActive: {fileID: 21300000, guid: 806917bc729bdaa498839709596f0fa5, type: 2}
+  _wakuRend: {fileID: 7827736657983451121}
   _nakamiApp: {fileID: 0}
   _sortingGroup: {fileID: 0}
   windowCover2D: {fileID: 0}

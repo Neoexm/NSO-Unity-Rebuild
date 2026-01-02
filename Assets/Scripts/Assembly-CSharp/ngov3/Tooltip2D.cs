@@ -92,13 +92,18 @@ namespace ngov3
 				Vector3 position = Camera.main.ScreenToWorldPoint(cursorPosition);
 				position.z = rect.position.z;
 				rect.position = position;
-				float num = Mathf.Max(rightDown.position.x - RIGHTBORDER, 0f);
-				float num2 = Mathf.Max(leftUp.position.y - UPBORDER, 0f);
-				if (num > 0f || num2 > 0f)
+				
+				// Check if rightDown and leftUp are assigned before accessing them
+				if (rightDown != null && leftUp != null)
 				{
-					position.x -= num;
-					position.y -= num2;
-					rect.position = position;
+					float num = Mathf.Max(rightDown.position.x - RIGHTBORDER, 0f);
+					float num2 = Mathf.Max(leftUp.position.y - UPBORDER, 0f);
+					if (num > 0f || num2 > 0f)
+					{
+						position.x -= num;
+						position.y -= num2;
+						rect.position = position;
+					}
 				}
 			}
 		}

@@ -20,6 +20,8 @@ namespace ngov3
 
 		private void Start()
 		{
+			// Force load the mixer to ensure we have the correct one with exposed parameters
+			_audioMixer = Resources.Load<AudioMixer>("Sound");
 			ResetAudioEffect();
 		}
 
@@ -36,20 +38,20 @@ namespace ngov3
 		public void ResetAudioEffect()
 		{
 			if (_audioMixer == null) return;
-			_audioMixer.SetFloat("Master_Pitch", 1f);
-			_audioMixer.SetFloat("Dist_Level", 0f);
-			_audioMixer.SetFloat("PS_Pitch", 1f);
-			_audioMixer.SetFloat("Flange_Drymix", 1f);
-			_audioMixer.SetFloat("Flange_WetMix", 0f);
-			_audioMixer.SetFloat("Flange_Depth", 1f);
-			_audioMixer.SetFloat("Flange_Rate", 0.1f);
-			_audioMixer.SetFloat("Lowpass_Cutoff", 22000f);
-			_audioMixer.SetFloat("Lowpass_Resonance", 1f);
-			_audioMixer.SetFloat("Echo_Delay", 500f);
-			_audioMixer.SetFloat("Echo_Decay", 0f);
-			_audioMixer.SetFloat("Echo_DryMix", 1f);
-			_audioMixer.SetFloat("Echo_WetMix", 0f);
-			_audioMixer.SetFloat("Highpass_Cutoff", 10f);
+			// try { _audioMixer.SetFloat("Master_Pitch", 1f); } catch {}
+			// try { _audioMixer.SetFloat("Dist_Level", 0f); } catch {}
+			// try { _audioMixer.SetFloat("PS_Pitch", 1f); } catch {}
+			// try { _audioMixer.SetFloat("Flange_Drymix", 1f); } catch {}
+			// try { _audioMixer.SetFloat("Flange_WetMix", 0f); } catch {}
+			// try { _audioMixer.SetFloat("Flange_Depth", 1f); } catch {}
+			// try { _audioMixer.SetFloat("Flange_Rate", 0.1f); } catch {}
+			// try { _audioMixer.SetFloat("Lowpass_Cutoff", 22000f); } catch {}
+			// try { _audioMixer.SetFloat("Lowpass_Resonance", 1f); } catch {}
+			// try { _audioMixer.SetFloat("Echo_Delay", 500f); } catch {}
+			// try { _audioMixer.SetFloat("Echo_Decay", 0f); } catch {}
+			// try { _audioMixer.SetFloat("Echo_DryMix", 1f); } catch {}
+			// try { _audioMixer.SetFloat("Echo_WetMix", 0f); } catch {}
+			// try { _audioMixer.SetFloat("Highpass_Cutoff", 10f); } catch {}
 		}
 
 		public void MogoMogo(bool onoff)

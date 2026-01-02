@@ -90,13 +90,16 @@ namespace ngov3
 
 		private void Start()
 		{
-			if (imageOverHungObject != null)
+			if (imageOverHungObject != null && base.transform.parent != null && base.transform.parent.parent != null)
 			{
 				imageOverHungObject.SetParentRect(base.transform.parent.parent.GetComponent<RectTransform>());
 			}
 			rectTransform.offsetMin = new Vector2(0f, rectTransform.offsetMin.y);
 			rectTransform.offsetMax = new Vector2(0f, rectTransform.offsetMax.y);
-			cellalpha.SetAlpha(0f);
+			if (cellalpha != null)
+			{
+				cellalpha.SetAlpha(0f);
+			}
 		}
 
 		private void OnDestroy()
@@ -138,7 +141,10 @@ namespace ngov3
 		public void setDayPart(int DayPart)
 		{
 			changeDayPart(DayPart);
-			cellalpha.DOFade(0.2f, 1f, this.GetCancellationTokenOnDestroy()).Forget();
+			if (cellalpha != null)
+			{
+				cellalpha.DOFade(0.2f, 1f, this.GetCancellationTokenOnDestroy()).Forget();
+			}
 			setDaypartLang(DayPart);
 			SetLayoutSeparator();
 		}
@@ -181,7 +187,14 @@ namespace ngov3
 		public async UniTask setData(JineDrawable nakami, int kidokMilliSecond = 100)
 		{
 			this.nakami = nakami;
-			cellalpha.SetAlpha(0f);
+			if (_resourceMaster == null)
+			{
+				_resourceMaster = Resources.Load<ResourceLocalMaster>("localmaster/ResourceLocalMaster");
+			}
+			if (cellalpha != null)
+			{
+				cellalpha.SetAlpha(0f);
+			}
 			SetStamp(nakami);
 			if (nakami.ImageId.IsNotEmpty())
 			{
@@ -220,7 +233,10 @@ namespace ngov3
 				OnKidoku();
 			}
 			SetLayout(nakami);
-			await cellalpha.DOFade(0.4f, 1f);
+			if (cellalpha != null)
+			{
+				await cellalpha.DOFade(0.4f, 1f);
+			}
 			if (nakami.JineUserType == JineUserType.pi && kidokMilliSecond > 1)
 			{
 				Observable.Timer(TimeSpan.FromSeconds(nakami.kidokumillisecond / 1000)).Subscribe(delegate

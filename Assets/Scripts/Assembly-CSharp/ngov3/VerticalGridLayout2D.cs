@@ -27,7 +27,7 @@ namespace ngov3
 
 		private RectSizeSyncVerticalLayoutd2D _sizeSync;
 
-		private IEnumerable<ILayoutElement2D> ActiveTargetObjects => targetObjects.Where((ILayoutElement2D o) => o.RectTransform.gameObject.activeSelf);
+		private IEnumerable<ILayoutElement2D> ActiveTargetObjects => targetObjects.Where((ILayoutElement2D o) => o != null && o.RectTransform != null && o.RectTransform.gameObject.activeSelf);
 
 		public float CurrentHight { get; private set; }
 
@@ -42,7 +42,10 @@ namespace ngov3
 
 		private void Awake()
 		{
-			targetObjects.AddRange(preLoadLayoutElements);
+			if (preLoadLayoutElements != null)
+			{
+				targetObjects.AddRange(preLoadLayoutElements);
+			}
 			RectTransform rectTransform = GetComponent<RectTransform>();
 			_sizeSync = GetComponent<RectSizeSyncVerticalLayoutd2D>();
 			(from _ in this.UpdateAsObservable()
@@ -56,7 +59,8 @@ namespace ngov3
 
 		private void SetObjectPostion(IEnumerable<ILayoutElement2D> targetObjects)
 		{
-			IOrderedEnumerable<ILayoutElement2D> source = targetObjects.OrderBy((ILayoutElement2D o) => o.RectTransform.transform.GetSiblingIndex());
+			var validObjects = targetObjects.Where(o => o != null && o.RectTransform != null).ToList();
+			IOrderedEnumerable<ILayoutElement2D> source = validObjects.OrderBy((ILayoutElement2D o) => o.RectTransform.transform.GetSiblingIndex());
 			for (int num = 0; num < source.Count(); num++)
 			{
 				float num2 = source.Take(num).Sum((ILayoutElement2D ob) => ob.RectTransform.rect.size.y) + padding * (float)num + marginTop;

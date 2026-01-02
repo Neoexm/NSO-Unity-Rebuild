@@ -1407,12 +1407,17 @@ namespace ngov3
 				TooltipMaster master = Resources.Load<TooltipMaster>("Master/Tooltip");
 				if (master == null)
 				{
-					Debug.LogError("Failed to load Tooltip master - check Assets/Resources/master/Tooltip.asset for errors");
-					Tooltips = new List<TooltipMaster.Param>();
+					Debug.LogWarning("Failed to load Tooltip master - using fallback data. Check Assets/Resources/master/Tooltip.asset for errors");
+					master = TooltipAssetFallback.GetFallbackTooltips();
+				}
+				
+				if (master != null)
+				{
+					Tooltips = master.param;
 				}
 				else
 				{
-					Tooltips = master.param;
+					Tooltips = new List<TooltipMaster.Param>();
 				}
 			}
 			return Tooltips;

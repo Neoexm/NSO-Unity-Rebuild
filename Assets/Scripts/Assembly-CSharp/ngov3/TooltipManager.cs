@@ -48,8 +48,12 @@ namespace ngov3
 				{
 					if (_tooltip2DPrefab == null)
 					{
-						Debug.LogError("TooltipManager: _tooltip2DPrefab is not assigned in the Inspector!");
-						return;
+						_tooltip2DPrefab = Resources.Load<Tooltip2D>("Tooltip2D");
+						if (_tooltip2DPrefab == null)
+						{
+							Debug.LogError("TooltipManager: _tooltip2DPrefab is not assigned in the Inspector and could not be loaded from Resources!");
+							return;
+						}
 					}
 					_tooltip2DInstance = UnityEngine.Object.Instantiate(_tooltip2DPrefab, _sprite2DParent);
 					Vector3 vector = new Vector3(-3000f, 0f, 0f);

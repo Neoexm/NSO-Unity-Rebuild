@@ -8,7 +8,7 @@
         "com.unity.inputsystem": "1.1.1",
         "com.unity.cloud.gltfast": "6.12.1"
       },
-      "hash": "61cd9ca504269bfbefcb95bfb230aa8a1d493960"
+      "hash": "260f2cb0cd3f4f31b710531ff0721cbd3b92a620"
     },
     "com.rlabrecque.steamworks.net": {
       "version": "https://github.com/rlabrecque/Steamworks.NET.git?path=/com.rlabrecque.steamworks.net#2025.163.0",
@@ -218,6 +218,13 @@
         "com.unity.modules.ui": "1.0.0",
         "com.unity.modules.imgui": "1.0.0"
       }
+    },
+    "unity-missing-scripts-finder": {
+      "version": "https://github.com/RimuruDev/Unity-MissingScriptsFinder.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "e5fadd6a55f3266690b1a60234b75acde4a0678d"
     },
     "com.unity.modules.ai": {
       "version": "1.0.0",

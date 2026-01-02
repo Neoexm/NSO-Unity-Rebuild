@@ -7438,7 +7438,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1083}
   - component: {fileID: 3158}
-  - component: {fileID: 4147}
   m_Layer: 0
   m_Name: Rewired Input Manager Needy
   m_TagString: Untagged
@@ -19432,7 +19431,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1086}
   - component: {fileID: 4521}
-  - component: {fileID: 4101}
   m_Layer: 0
   m_Name: HaishinPostEffectlv2
   m_TagString: Untagged
@@ -78911,7 +78909,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _notiferParent: {fileID: 0}
-  _notiferPrefab: {fileID: 114214435411794834, guid: d30b407713d68aa4fa0bd78886beb334, type: 2}
+  _notiferPrefab: {fileID: 1791930521729574564, guid: 87fa61bae2444d0c8e25c20eff43c30b, type: 3}
 --- !u!114 &3484
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -86981,7 +86979,7 @@ MonoBehaviour:
   _windowBase: {fileID: 114746643142301620, guid: 38bcb28b31793f34089f412b35461e9f, type: 2}
   _windowBase_noInteractive: {fileID: 114151699841927246, guid: 7d9415cd1e5af8b47b9319bb9356d978, type: 2}
   _windowBase_Compact: {fileID: 114066985616952310, guid: 67eaf4a9979e54646b5eed4dc145cf7b, type: 2}
-  _windowBase2D: {fileID: 114338587446311230, guid: 63b30917cf320274b86492d4c41bc547, type: 2}
+  _windowBase2D: {fileID: 3970641280062508538, guid: 26ec7e8073b64320b3803bc5bb052b16, type: 3}
   _mediaPlayer: {fileID: 0}
   _die: {fileID: 114503105922134561, guid: 4c27e0b3078c7f444a6266a97e4eb582, type: 2}
   _Love: {fileID: 114875239655627544, guid: 10249dea8b00b7f479d770f552675db2, type: 2}
@@ -92864,18 +92862,6 @@ MonoBehaviour:
     m_VerticalOverflow: 0
     m_LineSpacing: 1
   m_Text: "\u6709\u540D\u914D\u4FE1\u8005 \u8D85\u7D76\u6700\u304B\u308F\u3066\u3093\u3057\u3061\u3083\u3093\u3053\u3068\u300C\u8D85\u3066\u3093\u3061\u3083\u3093\u300D\u304C\u708E\u4E0A\u2026\u2026\u305D\u306E\u610F\u5916\u3059\u304E\u308B\u7406\u7531\u3068\u306F\uFF01\uFF1F"
---- !u!114 &4101
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1039}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe0ab0bce028d4ab1c189a86b8e79910, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &4102
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93610,11 +93596,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ToBottom: {fileID: 4422}
-  AmeJine: {fileID: 0}
-  PiJine: {fileID: 0}
-  PiJineWithButton: {fileID: 0}
-  Separator: {fileID: 0}
-  TimeSeparator: {fileID: 0}
+  AmeJine: {fileID: 1791930521729574619, guid: 25793b4be99548f6a3e9df34eca03c03, type: 3}
+  PiJine: {fileID: 1791930521729574546, guid: ea880336749d436783820696741d49ca, type: 3}
+  PiJineWithButton: {fileID: 1791930521729574545, guid: 8a16cf28dd2c4ca4938bfd76e4d6dd12, type: 3}
+  Separator: {fileID: 1791930521729574779, guid: 4facc4ead7b24ca0b61c3450b33e4733, type: 3}
+  TimeSeparator: {fileID: 1791930521729574720, guid: 71ecdca6255e4d0b9d06fd9c91a653db, type: 3}
   _jineWaku: {fileID: 2492}
   _scrollRect: {fileID: 4009}
   _piHenji: {fileID: 4236}
@@ -93847,64 +93833,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _stencil: 0
   _active: 1
---- !u!114 &4147
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 390}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa2a8ff64442e09788d6d658bab2df43, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _userData:
-    _allowedNpadStyles: -1
-    _joyConGripStyle: 1
-    _adjustIMUsForGripStyle: 1
-    _handheldActivationMode: 0
-    _assignJoysticksByNpadId: 1
-    _useVibrationThread: 1
-    _npadNo1:
-      _isAllowed: 1
-      _rewiredPlayerId: 0
-      _joyConAssignmentMode: -1
-    _npadNo2:
-      _isAllowed: 1
-      _rewiredPlayerId: 1
-      _joyConAssignmentMode: -1
-    _npadNo3:
-      _isAllowed: 1
-      _rewiredPlayerId: 2
-      _joyConAssignmentMode: -1
-    _npadNo4:
-      _isAllowed: 1
-      _rewiredPlayerId: 3
-      _joyConAssignmentMode: -1
-    _npadNo5:
-      _isAllowed: 1
-      _rewiredPlayerId: 4
-      _joyConAssignmentMode: -1
-    _npadNo6:
-      _isAllowed: 1
-      _rewiredPlayerId: 5
-      _joyConAssignmentMode: -1
-    _npadNo7:
-      _isAllowed: 1
-      _rewiredPlayerId: 6
-      _joyConAssignmentMode: -1
-    _npadNo8:
-      _isAllowed: 1
-      _rewiredPlayerId: 7
-      _joyConAssignmentMode: -1
-    _npadHandheld:
-      _isAllowed: 1
-      _rewiredPlayerId: 0
-      _joyConAssignmentMode: -1
-    _debugPad:
-      _enabled: 0
-      _rewiredPlayerId: 0
 --- !u!114 &4148
 MonoBehaviour:
   m_ObjectHideFlags: 0

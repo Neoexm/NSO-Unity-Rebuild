@@ -30,18 +30,24 @@ namespace ngov3
 		{
 			rect = GetComponent<RectTransform>();
 			parentRect = base.transform.parent.GetComponent<RectTransform>();
-			_cover.OnClickAsObservable().Subscribe(delegate
+			if (_cover != null)
 			{
-				Touched();
-			}).AddTo(_cover);
-			_MovableGrabber.OnBeginDragAsObservable2D.Subscribe(delegate
+				_cover.OnClickAsObservable().Subscribe(delegate
+				{
+					Touched();
+				}).AddTo(_cover);
+			}
+			if (_MovableGrabber != null)
 			{
-				Touched();
-			}).AddTo(base.gameObject);
-			(from _ in _MovableGrabber.OnBeginDragAsObservable2D.Where((PointerEventData e) => rect).SelectMany(_MovableGrabber.OnDragAsObservable2D).TakeUntil(_MovableGrabber.OnEndDragAsObservable2D)
-					.TakeWhile((PointerEventData e) => rect)
-				select SingletonMonoBehaviour<CursorManager>.Instance.CursorPosition).Pairwise().RepeatUntilDestroy(this).Subscribe(OnDrag)
-				.AddTo(_MovableGrabber);
+				_MovableGrabber.OnBeginDragAsObservable2D.Subscribe(delegate
+				{
+					Touched();
+				}).AddTo(base.gameObject);
+				(from _ in _MovableGrabber.OnBeginDragAsObservable2D.Where((PointerEventData e) => rect).SelectMany(_MovableGrabber.OnDragAsObservable2D).TakeUntil(_MovableGrabber.OnEndDragAsObservable2D)
+						.TakeWhile((PointerEventData e) => rect)
+					select SingletonMonoBehaviour<CursorManager>.Instance.CursorPosition).Pairwise().RepeatUntilDestroy(this).Subscribe(OnDrag)
+					.AddTo(_MovableGrabber);
+			}
 		}
 
 		protected virtual void OnDrag(Pair<Vector3> positions)

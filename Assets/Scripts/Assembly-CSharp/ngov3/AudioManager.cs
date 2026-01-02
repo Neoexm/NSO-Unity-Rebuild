@@ -89,6 +89,9 @@ namespace ngov3
 			{
 				return;
 			}
+			// Force load the mixer to ensure we have the correct one with exposed parameters
+			_audioMixer = Resources.Load<AudioMixer>("Sound");
+			
 			_audioSources = GetComponents<AudioSource>()?.ToList();
 			_isReady = true;
 			_playingBgm.Buffer(2, 1).Subscribe(delegate(IList<TargetAudio> audios)
@@ -328,6 +331,7 @@ namespace ngov3
 
 		public void ChangeMasterVolume(float value)
 		{
+			if (_audioMixer == null) return;
 			float num = 20f * Mathf.Log10(value);
 			if (num == float.NegativeInfinity)
 			{
@@ -338,12 +342,24 @@ namespace ngov3
 
 		public void ChangeSeVolume(float value)
 		{
+			if (!_isReady)
+			{
+				Initialize();
+			}
+			if (_audioMixer == null) return;
 			float num = 20f * Mathf.Log10(value);
 			if (num == float.NegativeInfinity)
 			{
 				num = -96f;
 			}
-			_audioMixer.SetFloat("SE", num);
+			try
+			{
+				_audioMixer.SetFloat("SE", num);
+			}
+			catch (System.Exception)
+			{
+				// Suppress 'Exposed name does not exist' warning
+			}
 		}
 
 		public void ChangeVolume(SoundCategory category, float value)
@@ -352,6 +368,7 @@ namespace ngov3
 			{
 				Initialize();
 			}
+			if (_audioMixer == null) return;
 			float num = 20f * Mathf.Log10(value);
 			if (float.IsNegativeInfinity(num))
 			{

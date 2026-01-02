@@ -826,16 +826,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5143f6ba1cb4a366d1dbefdc855b3d87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  icon: {fileID: 0}
+  icon: {fileID: 1791930523373741001}
   speaker: {fileID: 0}
   contentText: {fileID: 0}
   osIcon: {fileID: 0}
   ameIcon: {fileID: 0}
   rect: {fileID: 0}
   baloonRect: {fileID: 0}
-  leftUp: {fileID: 0}
-  rightDown: {fileID: 0}
-  fader2D: {fileID: 0}
+  leftUp: {fileID: 1791930523575067632}
+  rightDown: {fileID: 1791930523575067682}
+  fader2D: {fileID: 5071591314148715257}
 --- !u!114 &5071591314148715257
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -12,6 +12,1007 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d39f3365d29feed9e8ae9e6f4fc6110, type: 3}
   m_Name: myfile
   m_EditorClassIdentifier: 
-  AppList: []
+  AppList:
+  - AppNameJP: Webcam
+    AppName: 0
+    appType: 0
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Jine
+    AppName: 0
+    appType: 1
+    appIcon: {fileID: 21300000, guid: 28fa2cbec6454880b69ec78f04a1b2bd, type: 3}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 1825533770952869614, guid: 1d128172e640a5a4799572193d3a4488, type: 3}
+    is2DWindow: 1
+  - AppNameJP: Poketter
+    AppName: 0
+    appType: 2
+    appIcon: {fileID: 21300000, guid: 3a29effac57cfb647944b68b24234881, type: 3}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 1791930519833748510, guid: fe2196f583dd42dea78e36604de7b92b, type: 3}
+    is2DWindow: 1
+  - AppNameJP: TaskManagerForDebug
+    AppName: 0
+    appType: 3
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Pills
+    AppName: 0
+    appType: 4
+    appIcon: {fileID: 21300000, guid: 60494d8d569ca4a45a6661e1b4d91171, type: 3}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Internet
+    AppName: 0
+    appType: 5
+    appIcon: {fileID: 21300000, guid: b78f5a079ec23be47a1e04ad8e36d52f, type: 3}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Dinder
+    AppName: 0
+    appType: 6
+    appIcon: {fileID: 21300000, guid: 5a8d9b9787cb9524f8d583cdb138c9a1, type: 3}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Asobu
+    AppName: 0
+    appType: 7
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Darkness
+    AppName: 0
+    appType: 8
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: TextEditor
+    AppName: 0
+    appType: 9
+    appIcon: {fileID: 21300000, guid: c84f6826e311dde4e9cb31869791b2aa, type: 3}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Test
+    AppName: 0
+    appType: 10
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: GoOut
+    AppName: 0
+    appType: 11
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: MyPicture
+    AppName: 0
+    appType: 12
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 1791930519833748053, guid: a8f69a6e2da74d05ae416392ee0735f1, type: 3}
+    is2DWindow: 1
+  - AppNameJP: MyDocument
+    AppName: 0
+    appType: 13
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Bank
+    AppName: 0
+    appType: 14
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Broadcast
+    AppName: 0
+    appType: 15
+    appIcon: {fileID: 21300000, guid: 05fc01ddcfa1d2844b9b98c38d0f88b2, type: 3}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: ImageViewer
+    AppName: 0
+    appType: 16
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: MediaPlayer
+    AppName: 0
+    appType: 17
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: ControlPanel
+    AppName: 0
+    appType: 18
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: NetaChoose
+    AppName: 0
+    appType: 19
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Result
+    AppName: 0
+    appType: 20
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Sticky
+    AppName: 0
+    appType: 21
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: WebcamMini
+    AppName: 0
+    appType: 22
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Login
+    AppName: 0
+    appType: 23
+    appIcon: {fileID: 21300000, guid: 05fc01ddcfa1d2844b9b98c38d0f88b2, type: 3}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: TaskManager
+    AppName: 0
+    appType: 24
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Sleep
+    AppName: 0
+    appType: 25
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Entame
+    AppName: 0
+    appType: 26
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: TaskManagerforResult
+    AppName: 0
+    appType: 27
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Calling
+    AppName: 0
+    appType: 28
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Mail
+    AppName: 0
+    appType: 29
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: BrowserCrasher
+    AppName: 0
+    appType: 30
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: PillDypass
+    AppName: 0
+    appType: 31
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: PillPuron
+    AppName: 0
+    appType: 32
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: PillHipron
+    AppName: 0
+    appType: 33
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: PillHappa
+    AppName: 0
+    appType: 34
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: PillPsyche
+    AppName: 0
+    appType: 35
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: ShutDownDialog
+    AppName: 0
+    appType: 36
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: RebootDialog
+    AppName: 0
+    appType: 37
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: LoadDialog
+    AppName: 0
+    appType: 38
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Calendar
+    AppName: 0
+    appType: 39
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Keijiban
+    AppName: 0
+    appType: 40
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: EndingPoketter
+    AppName: 0
+    appType: 41
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: LoadData
+    AppName: 0
+    appType: 42
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: TimePassDialog
+    AppName: 0
+    appType: 43
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Train
+    AppName: 0
+    appType: 44
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: EgosaResult
+    AppName: 0
+    appType: 45
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 1791930519833748571, guid: d7bc573982c24c13a83321b937bd038d, type: 3}
+    is2DWindow: 1
+  - AppNameJP: Yakujo
+    AppName: 0
+    appType: 46
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: YachinMail
+    AppName: 0
+    appType: 47
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Psyche1
+    AppName: 0
+    appType: 48
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Psyche2
+    AppName: 0
+    appType: 49
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Psyche3
+    AppName: 0
+    appType: 50
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Psyche4
+    AppName: 0
+    appType: 51
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Event_Diary001
+    AppName: 0
+    appType: 52
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Event_Diary002
+    AppName: 0
+    appType: 53
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Event_Diary003
+    AppName: 0
+    appType: 54
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Event_Diary004
+    AppName: 0
+    appType: 55
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: HintTextAfterEnding
+    AppName: 0
+    appType: 56
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: AsobuNeedy
+    AppName: 0
+    appType: 57
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: App_Ending_Grand
+    AppName: 0
+    appType: 58
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: App_Ending_Netshut
+    AppName: 0
+    appType: 59
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Daypart0
+    AppName: 0
+    appType: 60
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Daypart1
+    AppName: 0
+    appType: 61
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Daypart2
+    AppName: 0
+    appType: 62
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Daypart3
+    AppName: 0
+    appType: 63
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: LiveDark
+    AppName: 0
+    appType: 64
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: EndingDialog
+    AppName: 0
+    appType: 65
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: CrashMail
+    AppName: 0
+    appType: 66
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: CrashNakami
+    AppName: 0
+    appType: 67
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Medama
+    AppName: 0
+    appType: 68
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Die
+    AppName: 0
+    appType: 69
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 1791930519833748553, guid: d9a72e5e7bf443039a8d22ceac4113c6, type: 3}
+    is2DWindow: 1
+  - AppNameJP: Hakkyo
+    AppName: 0
+    appType: 70
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: LastEnd
+    AppName: 0
+    appType: 71
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: AsobuLust
+    AppName: 0
+    appType: 72
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Train_twilight
+    AppName: 0
+    appType: 73
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Train_night
+    AppName: 0
+    appType: 74
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: sayonalastDialog
+    AppName: 0
+    appType: 75
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: BroadcastMock
+    AppName: 0
+    appType: 76
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Uratter
+    AppName: 0
+    appType: 77
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: KeijibanMini
+    AppName: 0
+    appType: 78
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: medamaImage
+    AppName: 0
+    appType: 79
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Train_Ginga
+    AppName: 0
+    appType: 80
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Ideon_taiki
+    AppName: 0
+    appType: 81
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Ideon_2ch
+    AppName: 0
+    appType: 82
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Ideon_hutaba
+    AppName: 0
+    appType: 83
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Ideon_nico
+    AppName: 0
+    appType: 84
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Ideon_news
+    AppName: 0
+    appType: 85
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Ideon_Insta
+    AppName: 0
+    appType: 86
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Ideon_wiki
+    AppName: 0
+    appType: 87
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: Ideon_webcam
+    AppName: 0
+    appType: 88
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: PillPuron_Horror
+    AppName: 0
+    appType: 89
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
+  - AppNameJP: ManualHaishin
+    AppName: 0
+    appType: 90
+    appIcon: {fileID: 0}
+    FirstWidth: 500
+    FirstHeight: 800
+    FirstPosX: 0
+    FirstPosY: 0
+    isOnly: 0
+    InnerContent: {fileID: 0}
+    is2DWindow: 1
   AppDiffForCERO_D: []
   AppDiffForSteam: []
